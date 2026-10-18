@@ -83,10 +83,34 @@ def _fmt_usd(v):
     return "$%.2f" % v
 
 
-def _why(usd, pct_float, recipient):
-    """Clasifica el unlock: presion vendedora real vs ruido."""
+# Categorias de recipient -> sesgo de direccion (user rule 2026-10-18):
+#   el TIPO de unlock FILTRA la direccion a buscar (no es la senal de entrada).
+#   BTC solo veta si hay FOMO extremo (gauge-btc); en condiciones normales manda el sesgo.
+SELL_SIDE = ("team", "investor", "advisor", "insider", "private sale",
+             "market maker", "seed", "early backer", "ventures")
+HOLD_SIDE = ("ecosystem", "ecosistema", "foundation", "fundacion", "community",
+             "comunidad", "treasury", "tesoreria", "r&d", "staking", "liquidity",
+             "airdrop", "rewards", "validator", "grant")
+
+
+def _bias(recipient):
+    """Devuelve (sesgo, motivo) segun el recipient. sesgo in {SHORT, LONG, NEUTRAL}."""
     r = (recipient or "").lower()
-    eco = any(k in r for k in ("ecosystem", "ecosistema", "r&d", "foundation", "fundacion", "community"))
+    if not r or r == "desconocido":
+        return ("NEUTRAL", "recipient desconocido -> sin sesgo claro")
+    sells = [k for k in SELL_SIDE if k in r]
+    holds = [k for k in HOLD_SIDE if k in r]
+    if sells and not holds:
+        return ("SHORT", "recipient %s -> vendedores (insiders/MM) -> presion vendedora" % recipient)
+    if holds and not sells:
+        return ("LONG", "recipient %s -> retiene (recompensas/ecosistema) -> sin dump" % recipient)
+    if sells and holds:
+        return ("NEUTRAL", "recipient mixto %s -> senales cruzadas" % recipient)
+    return ("NEUTRAL", "recipient %s -> categoria no clasificada" % recipient)
+
+
+def _why(usd, pct_float, recipient, unlock_type=None):
+    """Clasifica el unlock: sesgo de direccion + materialidad (criterio situacional)."""
     try:
         usd = float(usd)
     except (TypeError, ValueError):
@@ -96,15 +120,21 @@ def _why(usd, pct_float, recipient):
     except (TypeError, ValueError):
         pf = 0.0
 
-    if usd < NOISE_USD and pf < NOISE_FLOAT:
-        return ("RUIDO", "Monto %s (<$200k) y %.3f%% del float -> no mueve precio, no operar."
+    bias, motivo = _bias(recipient)
+    tipo = ("linear" if (unlock_type or "").lower() == "linear" else "cliff")
+
+    # Materialidad: no hay corte fijo — se pesa % float + USD + tipo juntos.
+    # Un linear semanal recurrente es menos violento que un cliff puntual del mismo monto.
+    if pf < NOISE_FLOAT and usd < NOISE_USD:
+        return ("RUIDO", bias, "%s (<$200k y %.3f%% float) -> inmaterial, no filtra direccion."
                 % (_fmt_usd(usd), pf))
-    if eco:
-        return ("RUIDO", "Recipiente Ecosystem/R&D/Foundation -> retiene, no dump. Ruido.")
-    if pf >= NOISE_FLOAT or usd >= NOISE_USD:
-        return ("ALERTA", "Presion vendedora real: %s = %.2f%% del float. "
-                "Operar: short near evento o comprar dump post-unlock." % (_fmt_usd(usd), pf))
-    return ("CONTEXTO", "Impacto bajo. Vigilar sin operar.")
+    if tipo == "linear" and pf < 1.0:
+        return ("CONTEXTO", bias, "Emision linear recurrente %s (%.2f%% float/sem) -> "
+                "presion diluida, no es dump puntual. %s" % (_fmt_usd(usd), pf, motivo))
+
+    etiqueta = {"SHORT": "SESGO SHORT", "LONG": "SESGO LONG", "NEUTRAL": "SESGO NEUTRAL"}[bias]
+    return ("ALERTA", bias, "%s %s (%.2f%% float, %s) -> %s"
+            % (etiqueta, _fmt_usd(usd), pf, tipo, motivo))
 
 
 def layer0_unlocks():
@@ -140,7 +170,8 @@ def layer0_unlocks():
         usd = u.get("next_unlock_usd")
         pct_float = u.get("pct_float", u.get("pct_supply"))
         recipient = u.get("recipient")
-        tag, why = _why(usd, pct_float, recipient)
+        unlock_type = u.get("unlock_type")
+        tag, bias, why = _why(usd, pct_float, recipient, unlock_type)
         hora = d.isoformat()
         out.append("📋 HOY %s: unlock %s (%.2f%% float) a las %s — %s. %s" % (
             sym, _fmt_usd(usd), float(pct_float or 0), hora, why, tag))
