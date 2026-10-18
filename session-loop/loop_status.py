@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
-"""loop_status.py — Estado y control de los /loop de Hermes (motor nativo).
+"""loop_status.py — Panel EN VIVO de los /loop de Hermes (motor nativo).
 
-Muestra los wakeups in-sesión activos (y pausados) y permite pausar /
-reanudar / detener. Pensado para lanzarse desde un atajo de escritorio.
+Auto-refresca cada segundo (cuenta atrás viva) y permite pausar / reanudar /
+detener sin dejar de actualizarse. Pensado para un atajo de escritorio.
+
+    teclas:  p = pausar   r = reanudar   d = detener   q = salir
 """
 import os
 import sqlite3
@@ -17,6 +19,13 @@ from hermes_cli.loops import LoopState, LoopManager, format_interval  # noqa: E4
 
 META = "loop:"
 _DBURI = "file:" + STATEDB.replace("\\", "/") + "?mode=ro"
+_CLEAR = "\x1b[2J\x1b[H"
+_REFRESH_S = 1.0
+
+try:
+    import msvcrt  # Windows: lectura de teclas sin bloqueo
+except ImportError:  # pragma: no cover
+    msvcrt = None
 
 
 def _titles():
@@ -49,91 +58,121 @@ def all_loops():
 
 def _next_label(st):
     if st.status != "active":
-        return "-"
+        return "(no aplica)"
     rem = st.next_due_at - time.time()
-    return "ahora" if rem <= 0 else format_interval(rem)
+    if rem <= 0:
+        return "AHORA"
+    if rem < 60:
+        return f"{rem:4.1f}s"
+    return format_interval(rem)
 
 
-def render():
-    os.system("")  # habilita ANSI en consolas Windows
-    titles = _titles()
-    loops = all_loops()
-    print("=" * 78)
-    print("  HERMES  ·  /loop   (wakeups recurrentes en-sesión)")
-    print("  " + time.strftime("%Y-%m-%d %H:%M:%S"))
-    print("=" * 78)
+def _body(loops, titles):
+    out = ["=" * 78,
+           "  HERMES  ·  /loop   (wakeups recurrentes en-sesión)",
+           f"  {time.strftime('%Y-%m-%d %H:%M:%S')}    ·    refresco en vivo cada 1s",
+           "=" * 78]
     if not loops:
-        print("\n  No hay ningún loop configurado.")
-        print("  Crea uno en el chat con:   /loop 10m <prompt>\n")
-        return []
-    loops.sort(key=lambda x: (0 if x[1].status == "active" else 1, -x[1].created_at))
+        out += ["", "  No hay ningún loop configurado.",
+                "  Crea uno en el chat con:   /loop 10m <prompt>", ""]
+        return out
     for i, (sid, st) in enumerate(loops, 1):
         mark = {"active": "[ACTIVO]", "paused": "[PAUSADO]", "done": "[TERMINADO]"}.get(st.status, f"[{st.status.upper()}]")
-        print(f"\n  [{i}] {mark}  {titles.get(sid, sid)}")
-        print(f"       sesión  : {sid}")
+        out.append(f"\n  [{i}] {mark}  {titles.get(sid, sid)}")
+        out.append(f"       sesión  : {sid}")
         cad = format_interval(st.interval_seconds) if st.interval_seconds else "auto"
         cap = f"{st.ticks_fired}/{st.times}" if st.times else (f"{st.ticks_fired}/{st.max_ticks}" if st.max_ticks else f"{st.ticks_fired}/inf")
-        print(f"       cadencia: cada {cad}   ·   ticks: {cap}   ·   próximo: {_next_label(st)}")
-        if st.awaiting_response:
-            print("       (hay un turno del loop ejecutándose ahora mismo)")
-        if st.paused_reason:
-            print(f"       pausa   : {st.paused_reason}")
-        if st.last_stop_reason:
-            print(f"       fin     : {st.last_stop_reason}")
+        out.append(f"       cadencia: cada {cad}   ·   ticks: {cap}   ·   próximo: {_next_label(st)}")
+        if getattr(st, "awaiting_response", False):
+            out.append("       (turno del loop ejecutándose ahora mismo)")
+        if getattr(st, "paused_reason", None):
+            out.append(f"       pausa   : {st.paused_reason}")
+        if getattr(st, "last_stop_reason", None):
+            out.append(f"       fin     : {st.last_stop_reason}")
         head = " ".join((st.prompt or "").split())
-        print(f"       prompt  : {head[:110]}{'…' if len(head) > 110 else ''}")
-    print("\n" + "-" * 78)
-    print("  Acciones:   p=pausar   r=reanudar   d=detener   Enter=actualizar   q=salir")
-    print("-" * 78)
-    return loops
+        out.append(f"       prompt  : {head[:110]}{'…' if len(head) > 110 else ''}")
+    return out
 
 
-def act(loops, op, idx):
+def _footer():
+    return ["\n" + "-" * 78,
+            "  TECLAS:   p = pausar     r = reanudar     d = detener     q = salir",
+            "-" * 78]
+
+
+def _frame():
+    titles = _titles()
+    loops = all_loops()
+    loops.sort(key=lambda x: (0 if x[1].status == "active" else 1, -x[1].created_at))
+    return loops, "\n".join(_body(loops, titles) + _footer())
+
+
+def _act(loops, op, idx):
+    if not loops:
+        return
     if idx < 1 or idx > len(loops):
-        print("  Número inválido.")
         return
     sid, _ = loops[idx - 1]
     mgr = LoopManager(session_id=sid)
     if op == "p":
-        print("  " + (f"Pausado: {sid}" if mgr.pause(reason="pausado desde Loop Status") else "No se pudo pausar (¿no está activo?)."))
+        mgr.pause(reason="pausado desde Loop Status")
     elif op == "r":
-        print("  " + (f"Reanudado: {sid}" if mgr.resume() else "No se pudo reanudar (¿no existe?)."))
+        mgr.resume()
     elif op == "d":
-        print("  " + (f"Detenido: {sid}" if mgr.clear() else "No se pudo detener."))
+        mgr.clear()
+
+
+def _pick_idx(loops, op):
+    if len(loops) <= 1:
+        _act(loops, op, 1)
+        return
+    sys.stdout.write(f"\n  ¿Cuál? (1..{len(loops)})  ")
+    sys.stdout.flush()
+    while True:
+        ch = msvcrt.getwch()
+        if ch in ("\x1b", "\r", "\x03"):
+            return
+        if ch.isdigit():
+            _act(loops, op, int(ch))
+            return
+
+
+def run_live():
+    os.system("")  # habilita ANSI
+    loops, frame = _frame()
+    last = time.time()
+    sys.stdout.write(_CLEAR + frame + "\n")
+    sys.stdout.flush()
+    while True:
+        if msvcrt and msvcrt.kbhit():
+            ch = msvcrt.getwch()
+            if ch in ("q", "Q", "\x1b", "\x03"):
+                sys.stdout.write(_CLEAR + "\n")
+                return
+            if ch in ("p", "P", "r", "R", "d", "D"):
+                _pick_idx(loops, ch.lower())
+            loops, frame = _frame()
+            last = time.time()
+            sys.stdout.write(_CLEAR + frame + "\n")
+            sys.stdout.flush()
+        elif time.time() - last >= _REFRESH_S:
+            loops, frame = _frame()
+            last = time.time()
+            sys.stdout.write(_CLEAR + frame + "\n")
+            sys.stdout.flush()
+        time.sleep(0.05)
 
 
 def main():
-    loops = render()
-    if not sys.stdin.isatty():
+    if not sys.stdin.isatty() or msvcrt is None:
+        os.system("")
+        loops, frame = _frame()
+        print(frame)
         return
-    while True:
-        try:
-            cmd = input("\n  > ").strip().lower()
-        except (EOFError, KeyboardInterrupt):
-            print()
-            return
-        if cmd in ("q", "quit", "exit", "salir"):
-            return
-        if cmd == "":
-            loops = render()
-            continue
-        op = cmd[0]
-        if op in ("p", "r", "d"):
-            rest = cmd[1:].strip()
-            if rest.isdigit():
-                idx = int(rest)
-            elif len(loops) == 1:
-                idx = 1
-            else:
-                sel = input("  ¿Cuál número? ").strip()
-                if not sel.isdigit():
-                    print("  Cancelado.")
-                    continue
-                idx = int(sel)
-            act(loops, op, idx)
-            loops = render()
-        else:
-            print("  Opción no reconocida (p / r / d / Enter / q).")
+    try:
+        run_live()
+    except KeyboardInterrupt:
+        sys.stdout.write(_CLEAR + "\n")
 
 
 if __name__ == "__main__":
