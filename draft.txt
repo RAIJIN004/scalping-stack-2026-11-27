@@ -1,0 +1,13 @@
+$SPCX LONG Futures — cerrado parcialmente 📊
+
+Entrada: 0.04 @ 149.78 (10x)
+TP1: 0.03 @ 150.9 ✅
+SL: 0.01 @ 149.03 ❌
+
+Neto: +$0.026
+
+Volumen explosivo (20x) validó la entrada. TP1 tomado. La parcial restante tocó SL.
+
+Sentimiento LONG fase 1 (USDT alcista, BTC neutral).
+
+Balance: $1.221

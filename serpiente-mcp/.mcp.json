@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "serpiente": {
+      "type": "stdio",
+      "command": "C:\\Python313\\python.exe",
+      "args": [
+        "C:\\Users\\jhonv\\AppData\\Local\\hermes\\scripts\\serpiente-mcp\\serpiente_server.py"
+      ],
+      "env": {}
+    }
+  }
+}

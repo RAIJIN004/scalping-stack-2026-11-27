@@ -1,0 +1,13 @@
+ESCANEO COMPLETO: 525 monedas. Buscando...
+
+  ...50/525 monedas escaneadas
+  ...100/525 monedas escaneadas
+  ...150/525 monedas escaneadas
+  ...200/525 monedas escaneadas
+  ...250/525 monedas escaneadas
+  ...300/525 monedas escaneadas
+  ...350/525 monedas escaneadas
+  ...400/525 monedas escaneadas
+  ...450/525 monedas escaneadas
+  ...500/525 monedas escaneadas
+Sin señales E13 vivas (climax + RSI>85). NO OPERAR.

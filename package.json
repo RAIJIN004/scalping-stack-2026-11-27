@@ -1,0 +1,23 @@
+{
+  "name": "scripts",
+  "version": "1.0.0",
+  "description": "Solución para que **Playwright MCP (modo CDP) siempre tenga Chrome disponible en `127.0.0.1:9222`**, más el script de auto-aplicación a Computrabajo Colombia (sin experiencia, perfilar Jhon Viangelo).",
+  "main": "apply-ct.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/RAIJIN004/jhonv-automation-fixes.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/RAIJIN004/jhonv-automation-fixes/issues"
+  },
+  "homepage": "https://github.com/RAIJIN004/jhonv-automation-fixes#readme",
+  "dependencies": {
+    "playwright-core": "^1.63.0"
+  }
+}

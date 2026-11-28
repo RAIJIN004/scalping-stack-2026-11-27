@@ -1,0 +1,120 @@
+{
+  "last_direction": "LONG",
+  "last_post_ts": 1793130083,
+  "last_coins": [
+    "AGT",
+    "AIN"
+  ],
+  "image": "tpl_breakout.png",
+  "history": [
+    {
+      "ts": 1793128658,
+      "dir": "LONG",
+      "coins": [
+        "GRVT",
+        "BE"
+      ],
+      "text": "$BTC $GRVT $BE breaking above $80K resistance as institutional flow shifts toward altcoins with real momentum. GRVT showing breakout structure while BE rides the same wave higher. #BTC #BinanceFutures #Trading #Crypto #BinanceSquare"
+    },
+    {
+      "ts": 1793138900,
+      "dir": "LONG",
+      "coins": [
+        "GRVT",
+        "BE"
+      ],
+      "image": "tpl_breakout.png",
+      "text": "$BTC $GRVT $BE breaking above $80K resistance as institutional flow shifts toward altcoins with real momentum. GRVT showing breakout structure while BE rides the same wave higher. #BTC #BinanceFutures #Trading #Crypto #BinanceSquare"
+    },
+    {
+      "ts": 1793126799,
+      "dir": "LONG",
+      "coins": [
+        "INIT",
+        "BTW"
+      ],
+      "image": "tpl_breakout.png",
+      "text": "$BTC holding near $80.7K as bulls defend the lid \u2014 $INIT and $BTW are the names carving higher highs while the rest flattens. Riding the strength, staying patient for the next leg. #BTC #BinanceFutures #Trading #Crypto #BinanceSquare"
+    },
+    {
+      "ts": 1793027769,
+      "dir": "SHORT",
+      "coins": [
+        "HUMA",
+        "JCT"
+      ],
+      "image": "tpl_dump.png",
+      "text": "The $80K shelf is gone and the tape is not even pretending to catch it. $BTC is carving lower highs on the 4h with the $79.6K-$79.8K band as the only thing holding the bid, and $HUMA plus $JCT are the two names already sliding on their own without any buyer underneath. I'd rather sit short into this grind and let the offers keep doing the work \u2014 no need to force a long while the sellers stay in control.\n\n#BTC #BinanceFutures #Trading #Crypto #BinanceSquare"
+    },
+    {
+      "ts": 1793028622,
+      "dir": "SHORT",
+      "coins": [
+        "BTW",
+        "GTC"
+      ],
+      "image": "tpl_dump.png",
+      "text": "Risk assets are getting swept and crypto is riding the same wave down. $BTC lost the $80K handle on the AI selloff and $BTW plus $GTC are the two names already bleeding out with no bid underneath them \u2014 I'd rather stay short into this and let the sellers keep doing the work, no need to force a long while the offers stay heavy.\n\n#BTC #BinanceFutures #Trading #Crypto #BinanceSquare"
+    },
+    {
+      "ts": 1793029650,
+      "dir": "LONG",
+      "coins": [
+        "STRK",
+        "PYTH"
+      ],
+      "image": "tpl_breakout.png",
+      "text": "The crowd is split on the Fed and the tape is not waiting for an answer. $BTC is pinned under its 50-day with $79.6K as the last line of defense, while $STRK and $PYTH are the two names quietly gathering traction on their own. I'd rather ride the ones actually doing the work than chase the laggards.\n\n#BTC #BinanceFutures #Trading #Crypto #BinanceSquare"
+    },
+    {
+      "ts": 1793030640,
+      "dir": "LONG",
+      "coins": [
+        "AIN",
+        "LIT"
+      ],
+      "image": "tpl_breakout.png",
+      "text": "$BTC is pressing into the 81K zone and the flow behind it is the real story. $AIN is the name actually running with conviction while $LIT builds its own case \u2014 I'm long both and content to let the tape do the talking.\n\n#BTC #BinanceFutures #Trading #Crypto #BinanceSquare"
+    },
+    {
+      "ts": 1793031460,
+      "dir": "LONG",
+      "coins": [
+        "AGT",
+        "CRV"
+      ],
+      "image": "tpl_accumulation.png",
+      "text": "The $80K shelf is holding and the squeeze is getting tighter by the hour. $BTC is coiling between $80.1K and $80.9K with buyers absorbing every dip, while $AGT and $CRV are the two names quietly building their own case on the same bid. I'd rather be long the ones doing the work than wait for the laggards to catch up.\n\n#BTC #BinanceFutures #Trading #Crypto #BinanceSquare"
+    },
+    {
+      "ts": 1793032347,
+      "dir": "SHORT",
+      "coins": [
+        "ZRO",
+        "BIRB"
+      ],
+      "image": "tpl_dump.png",
+      "text": "The weekly anchor is doing its job and the tape keeps respecting it. $BTC is holding above the 200-week average near $67.5K while $ZRO and $BIRB keep carving lower highs on their own \u2014 I'm short both and happy to let the drift do the work.\n\n#BTC #BinanceFutures #Trading #Crypto #BinanceSquare"
+    },
+    {
+      "ts": 1793032800,
+      "dir": "SHORT",
+      "coins": [
+        "USELESS",
+        "IRYS"
+      ],
+      "image": "tpl_dump.png",
+      "text": "The offers are the only thing with any weight behind them right now. $BTC slipped back under $80K and $USELESS plus $IRYS are the two names already leaking lower on their own \u2014 I'm short both and content to let the drift do the work.\n\n#BTC #BinanceFutures #Trading #Crypto #BinanceSquare"
+    },
+    {
+      "ts": 1793130083,
+      "dir": "LONG",
+      "coins": [
+        "AGT",
+        "AIN"
+      ],
+      "image": "tpl_breakout.png",
+      "text": "$BTC AGT + AIN long, manteniendo tendencia alcista, rotando a nuevos activos con momentum. #BTC #BinanceFutures #Trading"
+    }
+  ]
+}

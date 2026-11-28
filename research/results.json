@@ -1,0 +1,2987 @@
+[
+  {
+    "name": "EXP-002a",
+    "hyp": "SHORT en sobrecompra extrema + subida parabolica",
+    "n": 162,
+    "winrate": 56.8,
+    "pnl": 54.4,
+    "per_trade": 0.336,
+    "wf": [
+      0.25,
+      0.1365,
+      0.644,
+      0.5144
+    ],
+    "verdict": "🥇 A"
+  },
+  {
+    "name": "EXP-002b",
+    "hyp": "LONG en sobreventa extrema + caida parabolica",
+    "n": 447,
+    "winrate": 51.2,
+    "pnl": 107.1,
+    "per_trade": 0.2397,
+    "wf": [
+      0.4493,
+      0.1514,
+      0.1716,
+      0.3097
+    ],
+    "verdict": "🥇 A"
+  },
+  {
+    "exp": "E3-ATR",
+    "hyp": "SHORT RSI>75 + ATR 1.5x sobre media",
+    "train": {
+      "n": 80,
+      "winrate": 56.2,
+      "per_trade": 0.3266
+    },
+    "valid": {
+      "n": 20,
+      "winrate": 65.0,
+      "per_trade": 0.1966
+    },
+    "verdict": "🥈 B",
+    "note": "n bajo en validación; prometedor"
+  },
+  {
+    "name": "E9-SHORT",
+    "hyp": "E9 SHORT: VolClimax 3x + vela>4% + RSI>82",
+    "n": 27,
+    "winrate": 85.2,
+    "pnl": 16.4,
+    "per_trade": 0.6074,
+    "wf": [
+      0.15,
+      0.67,
+      0.6375,
+      0.8
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E9-LONG",
+    "hyp": "E9 LONG: VolClimax 3x + vela>4% + RSI<18",
+    "n": 18,
+    "winrate": 83.3,
+    "pnl": 10.5,
+    "per_trade": 0.5833,
+    "wf": [
+      0,
+      0,
+      0.3667,
+      0.8
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E10-SHORT",
+    "hyp": "E10 SHORT: E9 + EMA9<EMA21 (tendencia bajista)",
+    "n": 0,
+    "winrate": 0,
+    "pnl": 0,
+    "per_trade": 0,
+    "wf": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E10-LONG",
+    "hyp": "E10 LONG: E9 + EMA9>EMA21 (tendencia alcista)",
+    "n": 0,
+    "winrate": 0,
+    "pnl": 0,
+    "per_trade": 0,
+    "wf": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E11",
+    "hyp": "E11: E9 combinado (SHORT+LONG) — ¿n≥40 y wr>84%?",
+    "n": 45,
+    "winrate": 84.4,
+    "pnl": 26.9,
+    "per_trade": 0.5978,
+    "wf": [
+      0.15,
+      0.67,
+      0.4941,
+      0.8
+    ],
+    "verdict": "🥈 B"
+  },
+  {
+    "name": "E13-SHORT",
+    "hyp": "E13 SHORT: E9 + RSI>85 (umbral más estricto)",
+    "n": 34,
+    "winrate": 85.3,
+    "pnl": 20.7,
+    "per_trade": 0.6088,
+    "wf": [
+      0.3667,
+      0.475,
+      0.5833,
+      0.8
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E14-SHORT",
+    "hyp": "E14 SHORT: E9 + RSI>88 (umbral aún más estricto)",
+    "n": 36,
+    "winrate": 94.4,
+    "pnl": 26.2,
+    "per_trade": 0.7278,
+    "wf": [
+      0.8,
+      0.8,
+      0.6818,
+      0.7071
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E15-SHORT",
+    "hyp": "E15 SHORT: E9 + RSI>83 (punto intermedio 82-85)",
+    "n": 64,
+    "winrate": 81.2,
+    "pnl": 35.6,
+    "per_trade": 0.5563,
+    "wf": [
+      0.8,
+      0.4941,
+      0.3895,
+      0.6818
+    ],
+    "verdict": "🥈 B"
+  },
+  {
+    "name": "E16-SHORT",
+    "hyp": "E16 SHORT: E13 + VolClimax 4x (umbral volumen más estricto)",
+    "n": 44,
+    "winrate": 84.1,
+    "pnl": 26.1,
+    "per_trade": 0.5932,
+    "wf": [
+      0.8,
+      0.54,
+      0.475,
+      0.6471
+    ],
+    "verdict": "🥈 B"
+  },
+  {
+    "name": "E17-SHORT",
+    "hyp": "E17 SHORT: E13 + Funding>0.01% (largos pagando caro)",
+    "n": 4,
+    "winrate": 75.0,
+    "pnl": 1.9,
+    "per_trade": 0.475,
+    "wf": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E18-SHORT",
+    "hyp": "E18 SHORT: E13 + BTC no sobrecompra (correlación beta)",
+    "n": 47,
+    "winrate": 85.1,
+    "pnl": 28.5,
+    "per_trade": 0.6064,
+    "wf": [
+      0.8,
+      0.5636,
+      0.5214,
+      0.6471
+    ],
+    "verdict": "🥈 B"
+  },
+  {
+    "name": "E19-SHORT",
+    "hyp": "E19 SHORT: E13 + EMA9<EMA21 (doble confirmación tendencia bajista)",
+    "n": 0,
+    "winrate": 0,
+    "pnl": 0,
+    "per_trade": 0,
+    "wf": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E20-SHORT",
+    "hyp": "E20 SHORT: E13 + RSI divergence (precio sube, RSI baja)",
+    "n": 0,
+    "winrate": 0,
+    "pnl": 0,
+    "per_trade": 0,
+    "wf": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E21-SHORT",
+    "hyp": "E21 SHORT: E13 con horizonte=2 (menos ruido, salida rápida)",
+    "n": 50,
+    "winrate": 86.0,
+    "pnl": 30.9,
+    "per_trade": 0.618,
+    "wf": [
+      0.8,
+      0.5833,
+      0.5214,
+      0.6632
+    ],
+    "verdict": "🥈 B"
+  },
+  {
+    "name": "E23-SHORT",
+    "hyp": "E23 SHORT: E13 + vol[i]<vol[i-1] (pico ya pasó, inicio reversión)",
+    "n": 10,
+    "winrate": 90.0,
+    "pnl": 6.7,
+    "per_trade": 0.67,
+    "wf": [
+      0.8,
+      0.8,
+      0.3667,
+      0.8
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E24-SHORT",
+    "hyp": "E24 SHORT: E13 + TP=0.9/SL=0.45 (ratio exacto 2:1)",
+    "n": 35,
+    "winrate": 85.7,
+    "pnl": 24.7,
+    "per_trade": 0.7071,
+    "wf": [
+      0.675,
+      0.5625,
+      0.6923,
+      0.9
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E25-SHORT",
+    "hyp": "E25 SHORT: E13 + vela actual es la más alta de las últimas 5",
+    "n": 48,
+    "winrate": 85.4,
+    "pnl": 29.3,
+    "per_trade": 0.6104,
+    "wf": [
+      0.8,
+      0.5636,
+      0.5214,
+      0.6556
+    ],
+    "verdict": "🥈 B"
+  },
+  {
+    "name": "E26-SHORT",
+    "hyp": "E26 SHORT: E13 + RSI>86 (sweet spot entre E13 y E14)",
+    "n": 44,
+    "winrate": 86.4,
+    "pnl": 27.4,
+    "per_trade": 0.6227,
+    "wf": [
+      0.8,
+      0.5636,
+      0.5833,
+      0.6375
+    ],
+    "verdict": "🥈 B"
+  },
+  {
+    "name": "E27-SHORT",
+    "hyp": "E27 SHORT: E13 + vol[i]>vol[i-1] (volumen creciente hacia el climax)",
+    "n": 27,
+    "winrate": 85.2,
+    "pnl": 16.4,
+    "per_trade": 0.6074,
+    "wf": [
+      0.5833,
+      0.54,
+      0.5111,
+      0.8
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E28-SHORT",
+    "hyp": "E28 SHORT: E13 + vela roja (c<o) — presión vendedora confirmada",
+    "n": 0,
+    "winrate": 0,
+    "pnl": 0,
+    "per_trade": 0,
+    "wf": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E29-SHORT",
+    "hyp": "E29 SHORT: E13 + rng>5% (rango más extremo, mayor reversión)",
+    "n": 41,
+    "winrate": 87.8,
+    "pnl": 26.3,
+    "per_trade": 0.6415,
+    "wf": [
+      0.8,
+      0.8,
+      0.5,
+      0.6375
+    ],
+    "verdict": "🥈 B"
+  },
+  {
+    "name": "E30-SHORT",
+    "hyp": "E30 SHORT: E29 + VolClimax 3.5x (sweet spot entre 3x y 4x)",
+    "n": 17,
+    "winrate": 88.2,
+    "pnl": 11.0,
+    "per_trade": 0.6471,
+    "wf": [
+      0.3667,
+      0.6143,
+      0.8,
+      0
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E31-SHORT",
+    "hyp": "E31 SHORT: E29 + TP=0.9/SL=0.45 (ratio 2:1, maximizar PnL)",
+    "n": 41,
+    "winrate": 87.8,
+    "pnl": 30.1,
+    "per_trade": 0.7354,
+    "wf": [
+      0.9,
+      0.9,
+      0.5885,
+      0.7313
+    ],
+    "verdict": "🥈 B"
+  },
+  {
+    "name": "E32-SHORT",
+    "hyp": "E32 SHORT: E31 + BTC plano (|chg 15m| < 1%) — beta risk minimizado",
+    "n": 41,
+    "winrate": 87.8,
+    "pnl": 30.1,
+    "per_trade": 0.7354,
+    "wf": [
+      0.9,
+      0.9,
+      0.5885,
+      0.7313
+    ],
+    "verdict": "🥈 B"
+  },
+  {
+    "name": "E33-SHORT",
+    "hyp": "E33 SHORT: E31 + SL/TP dinámico ATR-based (ATR*1.5 SL, ATR*2.5 TP)",
+    "n": 18,
+    "winrate": 38.9,
+    "pnl": -5.1,
+    "per_trade": -0.2852,
+    "wf": [
+      0.7772,
+      -0.4277,
+      1.8467,
+      0
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E34-SHORT",
+    "hyp": "E34 SHORT: E31 + VolClimax 3.2x (sweet spot entre 3x y 3.5x)",
+    "n": 17,
+    "winrate": 88.2,
+    "pnl": 12.6,
+    "per_trade": 0.7412,
+    "wf": [
+      0.45,
+      0.7071,
+      0.9,
+      0
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E35-SHORT",
+    "hyp": "E35 SHORT: E13 + TP=0.9/SL=0.45 (ratio 2:1, señal menos restrictiva)",
+    "n": 21,
+    "winrate": 90.5,
+    "pnl": 16.2,
+    "per_trade": 0.7714,
+    "wf": [
+      0.63,
+      0.7071,
+      0.9,
+      0.9
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E36-SHORT",
+    "hyp": "E36 SHORT: E31 + TP=1.2/SL=0.6 (ratio 2:1 amplio — captura más reversal)",
+    "n": 41,
+    "winrate": 80.5,
+    "pnl": 34.8,
+    "per_trade": 0.8488,
+    "wf": [
+      1.2,
+      1.2,
+      0.5077,
+      0.8625
+    ],
+    "verdict": "🥈 B"
+  },
+  {
+    "name": "E37-SHORT",
+    "hyp": "E37 SHORT: E31 con horizonte=2 (salida rápida, misma señal E31)",
+    "n": 41,
+    "winrate": 87.8,
+    "pnl": 30.1,
+    "per_trade": 0.7354,
+    "wf": [
+      0.9,
+      0.9,
+      0.5885,
+      0.7313
+    ],
+    "verdict": "🥈 B"
+  },
+  {
+    "name": "E38-SHORT",
+    "hyp": "E38 SHORT: E29 + TP=1.0/SL=0.5 (ratio 2:1 intermedio entre E31 y E36)",
+    "n": 41,
+    "winrate": 82.9,
+    "pnl": 30.5,
+    "per_trade": 0.7439,
+    "wf": [
+      1.0,
+      1.0,
+      0.5385,
+      0.7188
+    ],
+    "verdict": "🥈 B"
+  },
+  {
+    "name": "E39-SHORT",
+    "hyp": "E39 SHORT: E31 + TP=1.1/SL=0.55 (ratio 2:1 intermedio entre E38 y E36)",
+    "n": 41,
+    "winrate": 82.9,
+    "pnl": 33.6,
+    "per_trade": 0.8183,
+    "wf": [
+      1.1,
+      1.1,
+      0.5923,
+      0.7906
+    ],
+    "verdict": "🥈 B"
+  },
+  {
+    "name": "E40-SHORT",
+    "hyp": "E40 SHORT: E31 + TP=1.15/SL=0.575 (ratio 2:1 entre E39 y E36)",
+    "n": 41,
+    "winrate": 80.5,
+    "pnl": 33.3,
+    "per_trade": 0.8134,
+    "wf": [
+      1.15,
+      1.15,
+      0.4865,
+      0.8266
+    ],
+    "verdict": "🥈 B"
+  },
+  {
+    "name": "E41-SHORT",
+    "hyp": "E41 SHORT: E39 + VolClimax 3x baseline 50 velas (filtro más robusto)",
+    "n": 44,
+    "winrate": 79.5,
+    "pnl": 33.6,
+    "per_trade": 0.7625,
+    "wf": [
+      1.1,
+      1.1,
+      0.55,
+      0.7118
+    ],
+    "verdict": "🥈 B"
+  },
+  {
+    "name": "E42-SHORT",
+    "hyp": "E42 SHORT: E31 + rng>4.5% (sweet spot entre E13 4% y E29 5%)",
+    "n": 44,
+    "winrate": 84.1,
+    "pnl": 30.1,
+    "per_trade": 0.6852,
+    "wf": [
+      0.9,
+      0.63,
+      0.5885,
+      0.7313
+    ],
+    "verdict": "🥈 B"
+  },
+  {
+    "name": "E43-SHORT",
+    "hyp": "E43 SHORT: E31 + Streak>=3 (racha alcista, mayor agotamiento)",
+    "n": 27,
+    "winrate": 88.9,
+    "pnl": 20.2,
+    "per_trade": 0.75,
+    "wf": [
+      0.9,
+      0.9,
+      0.63,
+      0.75
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E44-SHORT",
+    "hyp": "E44 SHORT: E31 + CLV<0.5 (cierre en mitad inferior, rechazo intra-vela)",
+    "n": 3,
+    "winrate": 100.0,
+    "pnl": 2.7,
+    "per_trade": 0.9,
+    "wf": [
+      0,
+      0.9,
+      0,
+      0
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E45-SHORT",
+    "hyp": "E45 SHORT: E31 + RVOL>2x (baseline 100v) — filtro volumen relativo robusto",
+    "n": 41,
+    "winrate": 87.8,
+    "pnl": 30.1,
+    "per_trade": 0.7354,
+    "wf": [
+      0.9,
+      0.9,
+      0.5885,
+      0.7313
+    ],
+    "verdict": "🥈 B"
+  },
+  {
+    "name": "E46-SHORT",
+    "hyp": "E46 SHORT: E31 en velas 15m (¿mantiene el edge en timeframe mayor?)",
+    "n": 68,
+    "winrate": 80.9,
+    "pnl": 43.6,
+    "per_trade": 0.6419,
+    "wf": [
+      0.7962,
+      0.7773,
+      0.4275,
+      0.675
+    ],
+    "verdict": "🥈 B"
+  },
+  {
+    "name": "E47-SHORT",
+    "hyp": "E47 SHORT: E31 + book pressure proxy (vol alcista/bajista < 2x)",
+    "n": 9,
+    "winrate": 88.9,
+    "pnl": 6.8,
+    "per_trade": 0.75,
+    "wf": [
+      0.9,
+      0.5625,
+      0.9,
+      0
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E48-SHORT",
+    "hyp": "E48 SHORT: E31 + book pressure proxy (vol alcista/bajista < 3x)",
+    "n": 10,
+    "winrate": 80.0,
+    "pnl": 6.3,
+    "per_trade": 0.63,
+    "wf": [
+      0.225,
+      0.5625,
+      0.9,
+      0
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E49-SHORT",
+    "hyp": "E49 SHORT: E31 + RSI rollover (RSI[i]<=RSI[i-1]) — RSI ya pasó su pico",
+    "n": 0,
+    "winrate": 0,
+    "pnl": 0,
+    "per_trade": 0,
+    "wf": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E50-SHORT",
+    "hyp": "E50 SHORT: E31 + precio < EMA200 (tendencia de fondo bajista)",
+    "n": 1,
+    "winrate": 100.0,
+    "pnl": 0.9,
+    "per_trade": 0.9,
+    "wf": [
+      0,
+      0.9,
+      0,
+      0
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E51-SHORT",
+    "hyp": "E51 SHORT: E31 en velas 1m (¿mantiene el edge en timeframe menor?)",
+    "n": 2,
+    "winrate": 100.0,
+    "pnl": 1.8,
+    "per_trade": 0.9,
+    "wf": [
+      0.9,
+      0.9,
+      0,
+      0
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E52-SHORT",
+    "hyp": "E52 SHORT: E31 + precio > EMA50 (tendencia alcista, filtro menos restrictivo que EMA200)",
+    "n": 41,
+    "winrate": 87.8,
+    "pnl": 30.1,
+    "per_trade": 0.7354,
+    "wf": [
+      0.9,
+      0.9,
+      0.5885,
+      0.7313
+    ],
+    "verdict": "🥈 B"
+  },
+  {
+    "name": "E53-SHORT",
+    "hyp": "E53 SHORT: E31 + RSI[i]>85 Y RSI[i-1]>85 (RSI sostenido 2 velas en sobrecompra)",
+    "n": 19,
+    "winrate": 100.0,
+    "pnl": 17.1,
+    "per_trade": 0.9,
+    "wf": [
+      0.9,
+      0.9,
+      0.9,
+      0.9
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E56-SHORT",
+    "hyp": "E56 SHORT: E31 + ATR[i]>1.5*ATR[i-5] (volatilidad acelerando, climax genuino)",
+    "n": 27,
+    "winrate": 85.2,
+    "pnl": 18.9,
+    "per_trade": 0.7,
+    "wf": [
+      0.5625,
+      0.675,
+      0.63,
+      0.9
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E57-SHORT",
+    "hyp": "E57 SHORT: E31 + volumen es máximo absoluto de últimas 10 velas (climax pronunciado)",
+    "n": 30,
+    "winrate": 86.7,
+    "pnl": 21.6,
+    "per_trade": 0.72,
+    "wf": [
+      0.9,
+      0.9,
+      0.6,
+      0.6545
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E31-SHORT",
+    "hyp": "E31 SHORT: E29 + TP=0.9/SL=0.45 (ratio 2:1, maximizar PnL)",
+    "n": 41,
+    "winrate": 87.8,
+    "pnl": 30.1,
+    "per_trade": 0.7354,
+    "wf": [
+      0.9,
+      0.9,
+      0.5885,
+      0.7313
+    ],
+    "verdict": "🥈 B"
+  },
+  {
+    "name": "E56-SHORT",
+    "hyp": "E56 SHORT: E31 + ATR[i]>1.5*ATR[i-5] (volatilidad acelerando, climax genuino)",
+    "n": 36,
+    "winrate": 88.9,
+    "pnl": 27.0,
+    "per_trade": 0.75,
+    "wf": [
+      0.9,
+      0.9,
+      0.6545,
+      0.72
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E54-SHORT",
+    "hyp": "E54 SHORT: E31 + filtro gap up (open[i] > close[i-1]*1.002) — impulso gap confirmado",
+    "n": 0,
+    "winrate": 0,
+    "pnl": 0,
+    "per_trade": 0,
+    "wf": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E55-SHORT",
+    "hyp": "E55 SHORT: E31 + vol[i]>vol[i-1] Y vol[i-1]>vol[i-2] (volumen acelerando 2 velas)",
+    "n": 21,
+    "winrate": 95.2,
+    "pnl": 17.6,
+    "per_trade": 0.8357,
+    "wf": [
+      0.9,
+      0.9,
+      0.9,
+      0.675
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E55-SHORT",
+    "hyp": "E55 SHORT: E31 + vol[i]>vol[i-1] Y vol[i-1]>vol[i-2] (volumen acelerando 2 velas)",
+    "n": 21,
+    "winrate": 95.2,
+    "pnl": 17.6,
+    "per_trade": 0.8357,
+    "wf": [
+      0.9,
+      0.9,
+      0.9,
+      0.675
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E58-SHORT",
+    "hyp": "E58 SHORT: E31 + VolClimax 3x baseline 30v (entre 20v y 50v)",
+    "n": 44,
+    "winrate": 84.1,
+    "pnl": 30.1,
+    "per_trade": 0.6852,
+    "wf": [
+      0.9,
+      0.9,
+      0.54,
+      0.6618
+    ],
+    "verdict": "🥈 B"
+  },
+  {
+    "name": "E59-SHORT",
+    "hyp": "E59 SHORT: E31 + 2 velas alcistas consecutivas (c[i]>c[i-1] y c[i-1]>c[i-2])",
+    "n": 36,
+    "winrate": 86.1,
+    "pnl": 25.6,
+    "per_trade": 0.7125,
+    "wf": [
+      0.9,
+      0.9,
+      0.5625,
+      0.7071
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E60-SHORT",
+    "hyp": "E60 SHORT: E31 + TP=0.85/SL=0.425 (ratio 2:1, entre E31 y E38)",
+    "n": 41,
+    "winrate": 87.8,
+    "pnl": 28.5,
+    "per_trade": 0.6945,
+    "wf": [
+      0.85,
+      0.85,
+      0.5558,
+      0.6906
+    ],
+    "verdict": "🥈 B"
+  },
+  {
+    "name": "E58-SHORT",
+    "hyp": "E58 SHORT: E31 + VolClimax 3x baseline 30v (entre 20v y 50v)",
+    "n": 44,
+    "winrate": 84.1,
+    "pnl": 30.1,
+    "per_trade": 0.6852,
+    "wf": [
+      0.9,
+      0.9,
+      0.54,
+      0.6618
+    ],
+    "verdict": "🥈 B"
+  },
+  {
+    "name": "E61-SHORT",
+    "hyp": "E61 SHORT: E31 + streak>=2 (racha alcista 2 velas, menos restrictivo que E43)",
+    "n": 36,
+    "winrate": 86.1,
+    "pnl": 25.6,
+    "per_trade": 0.7125,
+    "wf": [
+      0.9,
+      0.9,
+      0.5625,
+      0.7071
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E62-SHORT",
+    "hyp": "E62 SHORT: E31 + precio en máximo de últimas 20 velas (agotamiento en punto máximo)",
+    "n": 41,
+    "winrate": 87.8,
+    "pnl": 30.1,
+    "per_trade": 0.7354,
+    "wf": [
+      0.9,
+      0.9,
+      0.5885,
+      0.7313
+    ],
+    "verdict": "🥈 B"
+  },
+  {
+    "name": "E63-SHORT",
+    "hyp": "E63 SHORT: E31 + TP=1.05/SL=0.525 (ratio 2:1 entre E39 y E40)",
+    "n": 41,
+    "winrate": 82.9,
+    "pnl": 32.0,
+    "per_trade": 0.7811,
+    "wf": [
+      1.05,
+      1.05,
+      0.5654,
+      0.7547
+    ],
+    "verdict": "🥈 B"
+  },
+  {
+    "name": "E64-SHORT",
+    "hyp": "E64 SHORT: E31 + RSI[i]-RSI[i-3]>5 (momentum RSI rápido, climax de impulso)",
+    "n": 25,
+    "winrate": 84.0,
+    "pnl": 17.1,
+    "per_trade": 0.684,
+    "wf": [
+      0.5625,
+      0.675,
+      0.63,
+      0.9
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E65-SHORT",
+    "hyp": "E65 SHORT: E31 + vol[i-1]>2*avgv (volumen alto también en vela anterior, climax sostenido)",
+    "n": 27,
+    "winrate": 88.9,
+    "pnl": 20.2,
+    "per_trade": 0.75,
+    "wf": [
+      0.9,
+      0.9,
+      0.63,
+      0.7313
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E67-SHORT",
+    "hyp": "E67 SHORT: E31 + vol[i]>vol[i-1] (volumen creciente, impulso acelerando)",
+    "n": 32,
+    "winrate": 87.5,
+    "pnl": 23.4,
+    "per_trade": 0.7312,
+    "wf": [
+      0.9,
+      0.9,
+      0.63,
+      0.675
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E68-SHORT",
+    "hyp": "E68 SHORT: E31 con horizonte=4 (TP/SL en 4 velas, captura más del reversal)",
+    "n": 41,
+    "winrate": 87.8,
+    "pnl": 30.1,
+    "per_trade": 0.7354,
+    "wf": [
+      0.9,
+      0.9,
+      0.5885,
+      0.7313
+    ],
+    "verdict": "🥈 B"
+  },
+  {
+    "name": "E69-SHORT",
+    "hyp": "E69 SHORT: E31 con RSI(21) en vez de RSI(14) — filtro anti-ruido",
+    "n": 21,
+    "winrate": 100.0,
+    "pnl": 18.9,
+    "per_trade": 0.9,
+    "wf": [
+      0.9,
+      0.9,
+      0.9,
+      0.7773
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E70-SHORT",
+    "hyp": "E70 SHORT: E31 + c[i]>ema9[i] — sobrecalentamiento activo",
+    "n": 41,
+    "winrate": 87.8,
+    "pnl": 30.1,
+    "per_trade": 0.7354,
+    "wf": [
+      0.9,
+      0.9,
+      0.5885,
+      0.7313
+    ],
+    "verdict": "🥈 B"
+  },
+  {
+    "name": "E73-SHORT",
+    "hyp": "E73 SHORT: E31 + RSI[i-5]<70 — impulso reciente, no stagnación",
+    "n": 29,
+    "winrate": 89.7,
+    "pnl": 22.0,
+    "per_trade": 0.7603,
+    "wf": [
+      0.9,
+      0.9,
+      0.5143,
+      0.7875
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E74-SHORT",
+    "hyp": "E74 SHORT: E31 + vol[i] es máximo de últimas 5 velas — climax instantáneo",
+    "n": 31,
+    "winrate": 87.1,
+    "pnl": 22.5,
+    "per_trade": 0.7258,
+    "wf": [
+      0.9,
+      0.9,
+      0.63,
+      0.6545
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E75-SHORT",
+    "hyp": "E75 SHORT: E31 con TP=1.0/SL=0.4 (ratio 2.5:1, más reward)",
+    "n": 41,
+    "winrate": 82.9,
+    "pnl": 31.2,
+    "per_trade": 0.761,
+    "wf": [
+      1.0,
+      1.0,
+      0.5692,
+      0.7375
+    ],
+    "verdict": "🥈 B"
+  },
+  {
+    "name": "E77-SHORT",
+    "hyp": "E77 SHORT: E31 + RSI[i-1]>80 — sobrecompra sostenida 2 velas",
+    "n": 27,
+    "winrate": 88.9,
+    "pnl": 20.2,
+    "per_trade": 0.75,
+    "wf": [
+      0.9,
+      0.9,
+      0.5318,
+      0.9
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E79-SHORT",
+    "hyp": "E79 SHORT: E31 con TP=0.8/SL=0.45 (ratio 1.78:1, TP más fácil)",
+    "n": 41,
+    "winrate": 87.8,
+    "pnl": 26.6,
+    "per_trade": 0.6476,
+    "wf": [
+      0.8,
+      0.8,
+      0.5115,
+      0.6438
+    ],
+    "verdict": "🥈 B"
+  },
+  {
+    "name": "E80-SHORT",
+    "hyp": "E80 SHORT: E31 con TP=0.9/SL=0.4 (ratio 2.25:1, más reward)",
+    "n": 41,
+    "winrate": 87.8,
+    "pnl": 30.4,
+    "per_trade": 0.7415,
+    "wf": [
+      0.9,
+      0.9,
+      0.6,
+      0.7375
+    ],
+    "verdict": "🥈 B"
+  },
+  {
+    "name": "E81-SHORT",
+    "hyp": "E81 SHORT: E31 con TP=1.1/SL=0.45 (ratio 2.44:1, más reward)",
+    "n": 41,
+    "winrate": 82.9,
+    "pnl": 34.3,
+    "per_trade": 0.8354,
+    "wf": [
+      1.1,
+      1.1,
+      0.6231,
+      0.8094
+    ],
+    "verdict": "🥈 B"
+  },
+  {
+    "name": "E69-SHORT",
+    "hyp": "E69 SHORT: E31 con RSI(21) en vez de RSI(14) — filtro anti-ruido",
+    "n": 15,
+    "winrate": 100.0,
+    "pnl": 13.5,
+    "per_trade": 0.9,
+    "wf": [
+      0.9,
+      0.9,
+      0.9,
+      0.9
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E70-SHORT",
+    "hyp": "E70 SHORT: E31 + c[i]>ema9[i] — sobrecalentamiento activo",
+    "n": 30,
+    "winrate": 83.3,
+    "pnl": 20.2,
+    "per_trade": 0.675,
+    "wf": [
+      0.5625,
+      0.5625,
+      0.6545,
+      0.9
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E71-SHORT",
+    "hyp": "E71 SHORT: E31 + vol[i] > max(vol[i-4:i]) — volumen climax supera a las 4 velas anteriores (pico de volumen a corto plazo, más preciso que E57 con 10v)",
+    "n": 22,
+    "winrate": 81.8,
+    "pnl": 14.4,
+    "per_trade": 0.6545,
+    "wf": [
+      0.5625,
+      0.63,
+      0.5625,
+      0.9
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E82-SHORT",
+    "hyp": "E82 SHORT: E31 + RSI(14)>RSI(21) (momentum accelerating en sobrecompra)",
+    "n": 41,
+    "winrate": 87.8,
+    "pnl": 30.1,
+    "per_trade": 0.7354,
+    "wf": [
+      0.9,
+      0.9,
+      0.5885,
+      0.7313
+    ],
+    "verdict": "🥈 B"
+  },
+  {
+    "name": "E83-SHORT",
+    "hyp": "E83 SHORT: E31 + RSI[i]>85 AND RSI[i-1]>82 (RSI rising into extreme)",
+    "n": 9,
+    "winrate": 88.9,
+    "pnl": 6.8,
+    "per_trade": 0.75,
+    "wf": [
+      0.9,
+      0.9,
+      0.45,
+      0.9
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E84-SHORT",
+    "hyp": "E84 SHORT: E13 + TP=1.1/SL=0.55 (rng>4% + ratio 2:1, más señales que E39)",
+    "n": 49,
+    "winrate": 81.6,
+    "pnl": 39.1,
+    "per_trade": 0.7969,
+    "wf": [
+      1.1,
+      0.825,
+      0.6286,
+      0.825
+    ],
+    "verdict": "🥈 B"
+  },
+  {
+    "name": "E85-SHORT",
+    "hyp": "E85 SHORT: E31 + TP=1.3/SL=0.65 (ratio 2:1 más amplio que E36, captura más reversal)",
+    "n": 41,
+    "winrate": 78.0,
+    "pnl": 35.8,
+    "per_trade": 0.872,
+    "wf": [
+      1.3,
+      1.3,
+      0.55,
+      0.8125
+    ],
+    "verdict": "🥈 B"
+  },
+  {
+    "name": "E85-SHORT",
+    "hyp": "E85 SHORT: E31 + EMA9>EMA21 AND EMA21>EMA50 (tendencia alcista confirmada con EMA50)",
+    "n": 18,
+    "winrate": 88.9,
+    "pnl": 13.5,
+    "per_trade": 0.75,
+    "wf": [
+      0.45,
+      0.7071,
+      0.9,
+      0
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E86-SHORT",
+    "hyp": "E86 SHORT: E31 + TP=1.3/SL=0.65 (ratio 2:1 más amplio que E36, captura más reversal)",
+    "n": 41,
+    "winrate": 78.0,
+    "pnl": 35.8,
+    "per_trade": 0.872,
+    "wf": [
+      1.3,
+      1.3,
+      0.55,
+      0.8125
+    ],
+    "verdict": "🥈 B"
+  },
+  {
+    "name": "E87-SHORT",
+    "hyp": "E87 SHORT: E31 + vol[i]/vol[i-1] > 1.5 (ratio volumen vela actual vs anterior)",
+    "n": 27,
+    "winrate": 88.9,
+    "pnl": 20.2,
+    "per_trade": 0.75,
+    "wf": [
+      0.9,
+      0.9,
+      0.7071,
+      0.6545
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E88-SHORT",
+    "hyp": "E88 SHORT: E31 + vol[i]<vol[i-1] (volumen decayendo desde el pico dentro del climax)",
+    "n": 4,
+    "winrate": 100.0,
+    "pnl": 3.6,
+    "per_trade": 0.9,
+    "wf": [
+      0,
+      0.9,
+      0,
+      0
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E89-SHORT",
+    "hyp": "E89 SHORT: E31 + c[i]>ema21[i] (precio sobre EMA21, tendencia corta alcista)",
+    "n": 41,
+    "winrate": 87.8,
+    "pnl": 30.1,
+    "per_trade": 0.7354,
+    "wf": [
+      0.9,
+      0.9,
+      0.5885,
+      0.7313
+    ],
+    "verdict": "🥈 B"
+  },
+  {
+    "name": "E91-SHORT",
+    "hyp": "E91 SHORT: E31 + VolClimax 3x baseline 15v (entre 20v y 10v, más sensible)",
+    "n": 38,
+    "winrate": 86.8,
+    "pnl": 27.4,
+    "per_trade": 0.7224,
+    "wf": [
+      0.9,
+      0.9,
+      0.5318,
+      0.72
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E92-SHORT",
+    "hyp": "E92 SHORT: E31 + c[i]>o[i] (cuerpo verde genuino, climax de compra puro)",
+    "n": 41,
+    "winrate": 87.8,
+    "pnl": 30.1,
+    "per_trade": 0.7354,
+    "wf": [
+      0.9,
+      0.9,
+      0.5885,
+      0.7313
+    ],
+    "verdict": "🥈 B"
+  },
+  {
+    "name": "E93-SHORT",
+    "hyp": "E93 SHORT: E31 + rng[i]>1.5*max(rng[i-5:i]) (climax de rango relativo excepcional)",
+    "n": 20,
+    "winrate": 85.0,
+    "pnl": 14.0,
+    "per_trade": 0.6975,
+    "wf": [
+      0.9,
+      0.9,
+      0.63,
+      0.5625
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E94-SHORT",
+    "hyp": "E94 SHORT: E31 + rng[i]>2*rng[i-1] (expansión de rango extrema vs vela previa)",
+    "n": 14,
+    "winrate": 78.6,
+    "pnl": 8.6,
+    "per_trade": 0.6107,
+    "wf": [
+      0.9,
+      0.45,
+      0.5143,
+      0.9
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E94-SHORT",
+    "hyp": "E94 SHORT: E31 + rng[i]>2*rng[i-1] (expansión de rango extrema vs vela previa)",
+    "n": 19,
+    "winrate": 84.2,
+    "pnl": 13.1,
+    "per_trade": 0.6868,
+    "wf": [
+      0.9,
+      0.9,
+      0.5625,
+      0.6
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E98-SHORT",
+    "hyp": "E98 SHORT: E31 + c[i]/c[i-36]-1>5% (agotamiento por tendencia extendida, subida >5% en 3h)",
+    "n": 18,
+    "winrate": 88.9,
+    "pnl": 13.5,
+    "per_trade": 0.75,
+    "wf": [
+      0.45,
+      0.7071,
+      0.9,
+      0
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E99-SHORT",
+    "hyp": "E99 SHORT: E31 + RSI(14)>85 AND RSI(21)>82 (confluencia dual RSI, sobrecompra confirmada)",
+    "n": 24,
+    "winrate": 87.5,
+    "pnl": 17.6,
+    "per_trade": 0.7313,
+    "wf": [
+      0.45,
+      0.675,
+      0.75,
+      0.9
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E54-SHORT",
+    "hyp": "E54 SHORT: E31 + filtro gap up (open[i] > close[i-1]*1.002) — impulso gap confirmado",
+    "n": 0,
+    "winrate": 0,
+    "pnl": 0,
+    "per_trade": 0,
+    "wf": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E55-SHORT",
+    "hyp": "E55 SHORT: E31 + vol[i]>vol[i-1] Y vol[i-1]>vol[i-2] (volumen acelerando 2 velas)",
+    "n": 21,
+    "winrate": 95.2,
+    "pnl": 17.6,
+    "per_trade": 0.8357,
+    "wf": [
+      0.9,
+      0.9,
+      0.9,
+      0.675
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E58-SHORT",
+    "hyp": "E58 SHORT: E31 + VolClimax 3x baseline 30v (entre 20v y 50v)",
+    "n": 44,
+    "winrate": 84.1,
+    "pnl": 30.1,
+    "per_trade": 0.6852,
+    "wf": [
+      0.9,
+      0.9,
+      0.54,
+      0.6618
+    ],
+    "verdict": "🥈 B"
+  },
+  {
+    "name": "E59-SHORT",
+    "hyp": "E59 SHORT: E31 + 2 velas alcistas consecutivas (c[i]>c[i-1] y c[i-1]>c[i-2])",
+    "n": 36,
+    "winrate": 86.1,
+    "pnl": 25.6,
+    "per_trade": 0.7125,
+    "wf": [
+      0.9,
+      0.9,
+      0.5625,
+      0.7071
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E61-SHORT",
+    "hyp": "E61 SHORT: E31 + streak>=2 (racha alcista 2 velas, menos restrictivo que E43)",
+    "n": 36,
+    "winrate": 86.1,
+    "pnl": 25.6,
+    "per_trade": 0.7125,
+    "wf": [
+      0.9,
+      0.9,
+      0.5625,
+      0.7071
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E71-SHORT",
+    "hyp": "E71 SHORT: E31 + vol[i] > max(vol[i-4:i]) — volumen climax supera a las 4 velas anteriores (pico de volumen a corto plazo, más preciso que E57 con 10v)",
+    "n": 31,
+    "winrate": 87.1,
+    "pnl": 22.5,
+    "per_trade": 0.7258,
+    "wf": [
+      0.9,
+      0.9,
+      0.63,
+      0.6545
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E87-SHORT",
+    "hyp": "E87 SHORT: E31 + vol[i]/vol[i-1] > 1.5 (ratio volumen vela actual vs anterior)",
+    "n": 27,
+    "winrate": 88.9,
+    "pnl": 20.2,
+    "per_trade": 0.75,
+    "wf": [
+      0.9,
+      0.9,
+      0.7071,
+      0.6545
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E31-SHORT",
+    "hyp": "E31 SHORT: E29 + TP=0.9/SL=0.45 (ratio 2:1, maximizar PnL)",
+    "n": 41,
+    "winrate": 87.8,
+    "pnl": 30.1,
+    "per_trade": 0.7354,
+    "wf": [
+      0.9,
+      0.9,
+      0.5885,
+      0.7313
+    ],
+    "verdict": "🥈 B"
+  },
+  {
+    "name": "E100-SHORT",
+    "hyp": "E100 SHORT: E31 + TP=1.4/SL=0.7 (ratio 2:1 más amplio que E86 — buscar el pico de PnL/trade)",
+    "n": 41,
+    "winrate": 75.6,
+    "pnl": 36.4,
+    "per_trade": 0.8878,
+    "wf": [
+      1.4,
+      1.4,
+      0.5923,
+      0.7438
+    ],
+    "verdict": "🥈 B"
+  },
+  {
+    "name": "E101-SHORT",
+    "hyp": "E101 SHORT: E31 + TP=0.6/SL=0.45 (TP cercano, ratio 1.33:1 — maximizar winrate)",
+    "n": 41,
+    "winrate": 92.7,
+    "pnl": 21.5,
+    "per_trade": 0.5232,
+    "wf": [
+      0.6,
+      0.6,
+      0.3577,
+      0.6
+    ],
+    "verdict": "🥈 B"
+  },
+  {
+    "name": "E100-SHORT",
+    "hyp": "E100 SHORT: E31 + TP=1.4/SL=0.7 (ratio 2:1 más amplio que E86 — buscar el pico de PnL/trade)",
+    "n": 41,
+    "winrate": 75.6,
+    "pnl": 36.4,
+    "per_trade": 0.8878,
+    "wf": [
+      1.4,
+      1.4,
+      0.5923,
+      0.7438
+    ],
+    "verdict": "🥈 B"
+  },
+  {
+    "name": "E101-SHORT",
+    "hyp": "E101 SHORT: E31 + TP=0.6/SL=0.45 (TP cercano, ratio 1.33:1 — maximizar winrate)",
+    "n": 41,
+    "winrate": 92.7,
+    "pnl": 21.5,
+    "per_trade": 0.5232,
+    "wf": [
+      0.6,
+      0.6,
+      0.3577,
+      0.6
+    ],
+    "verdict": "🥈 B"
+  },
+  {
+    "name": "E88-SHORT",
+    "hyp": "E88 SHORT: E31 + vol[i]<vol[i-1] (volumen decayendo desde el pico dentro del climax)",
+    "n": 9,
+    "winrate": 88.9,
+    "pnl": 6.8,
+    "per_trade": 0.75,
+    "wf": [
+      0.9,
+      0.9,
+      0.45,
+      0.9
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E89-SHORT",
+    "hyp": "E89 SHORT: E31 + c[i]>ema21[i] (precio sobre EMA21, tendencia corta alcista)",
+    "n": 41,
+    "winrate": 87.8,
+    "pnl": 30.1,
+    "per_trade": 0.7354,
+    "wf": [
+      0.9,
+      0.9,
+      0.5885,
+      0.7313
+    ],
+    "verdict": "🥈 B"
+  },
+  {
+    "name": "E90-SHORT",
+    "hyp": "E90 SHORT: E31 + CLV>0.75 (vela climax cierra en el cuarto superior del rango, compra sostenida hasta el cierre)",
+    "n": 26,
+    "winrate": 84.6,
+    "pnl": 18.0,
+    "per_trade": 0.6923,
+    "wf": [
+      0.9,
+      0.9,
+      0.5625,
+      0.63
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E91-SHORT",
+    "hyp": "E91 SHORT: E31 + VolClimax 3x baseline 15v (entre 20v y 10v, más sensible)",
+    "n": 38,
+    "winrate": 86.8,
+    "pnl": 27.4,
+    "per_trade": 0.7224,
+    "wf": [
+      0.9,
+      0.9,
+      0.5318,
+      0.72
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E92-SHORT",
+    "hyp": "E92 SHORT: E31 + c[i]>o[i] (cuerpo verde genuino, climax de compra puro)",
+    "n": 41,
+    "winrate": 87.8,
+    "pnl": 30.1,
+    "per_trade": 0.7354,
+    "wf": [
+      0.9,
+      0.9,
+      0.5885,
+      0.7313
+    ],
+    "verdict": "🥈 B"
+  },
+  {
+    "name": "E93-SHORT",
+    "hyp": "E93 SHORT: E31 + rng[i]>1.5*max(rng[i-5:i]) (climax de rango relativo excepcional)",
+    "n": 20,
+    "winrate": 85.0,
+    "pnl": 14.0,
+    "per_trade": 0.6975,
+    "wf": [
+      0.9,
+      0.9,
+      0.63,
+      0.5625
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E94-SHORT",
+    "hyp": "E94 SHORT: E31 + rng[i]>2*rng[i-1] (expansión de rango extrema vs vela previa)",
+    "n": 19,
+    "winrate": 84.2,
+    "pnl": 13.1,
+    "per_trade": 0.6868,
+    "wf": [
+      0.9,
+      0.9,
+      0.5625,
+      0.6
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E95-SHORT",
+    "hyp": "E95 SHORT: E31 + RSI(14)>RSI(21) AND RSI(21)>80 (confluencia multi-RSI, momentum acelerando en sobrecompra)",
+    "n": 39,
+    "winrate": 89.7,
+    "pnl": 29.7,
+    "per_trade": 0.7615,
+    "wf": [
+      0.9,
+      0.9,
+      0.5625,
+      0.81
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E96-SHORT",
+    "hyp": "E96 SHORT: E31 + c[i]>ema9[i] (sobrecalentamiento activo, precio sobre EMA9)",
+    "n": 41,
+    "winrate": 87.8,
+    "pnl": 30.1,
+    "per_trade": 0.7354,
+    "wf": [
+      0.9,
+      0.9,
+      0.5885,
+      0.7313
+    ],
+    "verdict": "🥈 B"
+  },
+  {
+    "name": "E97-SHORT",
+    "hyp": "E97 SHORT: E31 + c[i]/c[i-5]>1.03 (agotamiento por distancia, subida acumulada >3% en 5 velas)",
+    "n": 41,
+    "winrate": 87.8,
+    "pnl": 30.1,
+    "per_trade": 0.7354,
+    "wf": [
+      0.9,
+      0.9,
+      0.5885,
+      0.7313
+    ],
+    "verdict": "🥈 B"
+  },
+  {
+    "name": "E98-SHORT",
+    "hyp": "E98 SHORT: E31 + c[i]/c[i-36]-1>5% (agotamiento por tendencia extendida, subida >5% en 3h)",
+    "n": 41,
+    "winrate": 87.8,
+    "pnl": 30.1,
+    "per_trade": 0.7354,
+    "wf": [
+      0.9,
+      0.9,
+      0.5885,
+      0.7313
+    ],
+    "verdict": "🥈 B"
+  },
+  {
+    "name": "E99-SHORT",
+    "hyp": "E99 SHORT: E31 + RSI(14)>85 AND RSI(21)>82 (confluencia dual RSI, sobrecompra confirmada)",
+    "n": 32,
+    "winrate": 90.6,
+    "pnl": 24.7,
+    "per_trade": 0.7734,
+    "wf": [
+      0.9,
+      0.9,
+      0.63,
+      0.7962
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E102-SHORT",
+    "hyp": "E102 SHORT: E31 + c[i]/c[i-10]-1>8% (agotamiento por tendencia extendida, subida >8% en 10 velas)",
+    "n": 33,
+    "winrate": 87.9,
+    "pnl": 24.3,
+    "per_trade": 0.7364,
+    "wf": [
+      0.9,
+      0.9,
+      0.5318,
+      0.7962
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E103-SHORT",
+    "hyp": "E103 SHORT: E31 con RSI(7) en vez de RSI(14) — RSI más rápido detecta agotamiento antes",
+    "n": 106,
+    "winrate": 74.5,
+    "pnl": 58.9,
+    "per_trade": 0.5561,
+    "wf": [
+      0.7313,
+      0.55,
+      0.405,
+      0.6231
+    ],
+    "verdict": "🥇 A"
+  },
+  {
+    "name": "E104-SHORT",
+    "hyp": "E104 SHORT: E103 + RSI(7)>90 (sweet spot del umbral RSI rápido, entre 85 de E103 y el extremo)",
+    "n": 72,
+    "winrate": 77.8,
+    "pnl": 43.2,
+    "per_trade": 0.6,
+    "wf": [
+      0.9,
+      0.5824,
+      0.3477,
+      0.7442
+    ],
+    "verdict": "🥈 B"
+  },
+  {
+    "name": "E66-SHORT",
+    "hyp": "E66 SHORT: E31 + RSI>85 en 5m Y 15m (confluencia multi-timeframe)",
+    "n": 5,
+    "winrate": 100.0,
+    "pnl": 4.5,
+    "per_trade": 0.9,
+    "wf": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E105-SHORT",
+    "hyp": "E105 SHORT: E31 + EMA9 girando bajista (ema9[i]<ema9[i-1]) — momentum agotandose",
+    "n": 0,
+    "winrate": 0,
+    "pnl": 0,
+    "per_trade": 0,
+    "wf": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E105-SHORT",
+    "hyp": "E105 SHORT: E31 + vol[i]>2*vol[i-1] (volumen doble que vela anterior, climax extremo)",
+    "n": 22,
+    "winrate": 86.4,
+    "pnl": 15.8,
+    "per_trade": 0.7159,
+    "wf": [
+      0.9,
+      0.9,
+      0.675,
+      0.6
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E106-SHORT",
+    "hyp": "E106 SHORT: E103 + RSI(7)>95 (techo de calidad del RSI rápido)",
+    "n": 29,
+    "winrate": 93.1,
+    "pnl": 23.4,
+    "per_trade": 0.8069,
+    "wf": [
+      0.9,
+      0.9,
+      0.765,
+      0.7875
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E107-SHORT",
+    "hyp": "E107 SHORT: E31 + RSI(14)>85 en 5m AND RSI(14)>75 en 15m (confluencia multi-timeframe asimétrica, lección de E66)",
+    "n": 17,
+    "winrate": 88.2,
+    "pnl": 12.6,
+    "per_trade": 0.7412,
+    "wf": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E108-SHORT",
+    "hyp": "E108 SHORT: E31 + RSI(7)>85 (confluencia dual RSI, ambos períodos en sobrecompra)",
+    "n": 41,
+    "winrate": 87.8,
+    "pnl": 30.1,
+    "per_trade": 0.7354,
+    "wf": [
+      0.9,
+      0.9,
+      0.5885,
+      0.7313
+    ],
+    "verdict": "🥈 B"
+  },
+  {
+    "name": "E109-SHORT",
+    "hyp": "E109 SHORT: E31 + TP=0.7/SL=0.45 (ratio 1.56:1, punto intermedio entre E101 0.6/0.45 y E79 0.8/0.45)",
+    "n": 41,
+    "winrate": 90.2,
+    "pnl": 24.1,
+    "per_trade": 0.5878,
+    "wf": [
+      0.7,
+      0.7,
+      0.4346,
+      0.6281
+    ],
+    "verdict": "🥈 B"
+  },
+  {
+    "name": "E111-SHORT",
+    "hyp": "E111 SHORT: E31 + RSI(14) en máximo de las últimas 10 velas (sobrecompra fresca)",
+    "n": 39,
+    "winrate": 89.7,
+    "pnl": 29.7,
+    "per_trade": 0.7615,
+    "wf": [
+      0.9,
+      0.9,
+      0.675,
+      0.7313
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E112-SHORT",
+    "hyp": "E112 SHORT: E31 + c[i]/c[i-1]-1 > 2% (cuerpo alcista fuerte, no solo mecha)",
+    "n": 38,
+    "winrate": 86.8,
+    "pnl": 27.4,
+    "per_trade": 0.7224,
+    "wf": [
+      0.9,
+      0.9,
+      0.5885,
+      0.72
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E113-SHORT",
+    "hyp": "E113 SHORT: E31 + RSI(14)>70 en 15m (lead-lag multi-timeframe, menos restrictivo que E107)",
+    "n": 24,
+    "winrate": 83.3,
+    "pnl": 16.2,
+    "per_trade": 0.675,
+    "wf": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E114-SHORT",
+    "hyp": "E114 SHORT: E31 + precio 5m > max(high 15m últimas 12 velas) — lead-lag con precio, no RSI",
+    "n": 30,
+    "winrate": 83.3,
+    "pnl": 20.25,
+    "per_trade": 0.675,
+    "wf": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "verdict": "❌ D",
+    "why": "muestra insuficiente (n<40)"
+  },
+  {
+    "name": "E115-SHORT",
+    "hyp": "E115 SHORT: E31 + c[i]/ema200[i]-1 > 3% (estiramiento extremo sobre EMA200, mean-reversion más probable)",
+    "n": 40,
+    "winrate": 87.5,
+    "pnl": 29.2,
+    "per_trade": 0.7312,
+    "wf": [
+      0.9,
+      0.9,
+      0.589,
+      0.731
+    ],
+    "verdict": "🥈 B",
+    "why": "PROMETEDOR (n=40, wf 4/4) — estadísticamente idéntico a E31, filtro EMA200 redundante"
+  },
+  {
+    "name": "E119-SHORT",
+    "hyp": "E119 SHORT: E31 + vol[i] entre 3x-5x avgv (evitar blow-offs >5x, climax genuino 3x-5x)",
+    "n": 7,
+    "winrate": 85.7,
+    "pnl": 5.0,
+    "per_trade": 0.7071,
+    "wf": [
+      0,
+      0.9,
+      0.5625,
+      0.9
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E120-SHORT",
+    "hyp": "E120 SHORT: E31 + Bollinger %B > 1.0 (precio sobre banda superior, sobrecompra dinámica adaptada a volatilidad)",
+    "n": 18,
+    "winrate": 88.9,
+    "pnl": 13.5,
+    "per_trade": 0.75,
+    "wf": [
+      0.45,
+      0.707,
+      0.9,
+      0
+    ],
+    "verdict": "❌ D",
+    "why": "muestra insuficiente (n<40) + OOS n=0 (señal demasiado restrictiva en monedas nuevas)"
+  },
+  {
+    "name": "E123-SHORT",
+    "hyp": "E123 SHORT: E31 + RSI(7)>85 (RSI más rápido, entrada anticipada al climax)",
+    "n": 78,
+    "winrate": 78.2,
+    "pnl": 47.2,
+    "per_trade": 0.6058,
+    "wf": [
+      0.9,
+      0.7412,
+      0.468,
+      0.5741
+    ],
+    "verdict": "🥈 B",
+    "why": "PROMETEDOR (n=78, wf 4/4) — no supera a E9-RSI82 (84.4%)"
+  },
+  {
+    "name": "E124-SHORT",
+    "hyp": "E124 SHORT: E31 + StochRSI(14)>95 (RSI en extremo superior de su rango reciente, momentum en punto máximo)",
+    "n": 30,
+    "winrate": 83.3,
+    "pnl": 20.2,
+    "per_trade": 0.675,
+    "wf": [
+      0.5625,
+      0.5625,
+      0.6545,
+      0.9
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E126-SHORT",
+    "hyp": "E126 SHORT: E13 + RSI(7)>90 (RSI rápido en extremo, sin filtro rng>5%)",
+    "n": 48,
+    "winrate": 87.5,
+    "pnl": 35.1,
+    "per_trade": 0.7312,
+    "wf": [
+      0.9,
+      0.7773,
+      0.6107,
+      0.75
+    ],
+    "verdict": "🥈 B",
+    "valid": {
+      "n": 1,
+      "winrate": 100.0,
+      "per_trade": 0.9,
+      "note": "Validación OOS insuficiente (n=1) — señal muy restrictiva en monedas nuevas"
+    }
+  },
+  {
+    "name": "E127-SHORT",
+    "hyp": "E127 SHORT: E31 + ATR[i]>1.2*ATR[i-10] (volatilidad expandiéndose en 10 velas)",
+    "n": 18,
+    "winrate": 88.9,
+    "pnl": 13.5,
+    "per_trade": 0.75,
+    "wf": [
+      0.45,
+      0.707,
+      0.9,
+      0
+    ],
+    "verdict": "❌ D",
+    "why": "muestra insuficiente (n<40)"
+  },
+  {
+    "name": "E128-SHORT",
+    "hyp": "E128 SHORT: E31 en velas 1m (micro-ruido, ultima dimension temporal sin explorar)",
+    "interval": "1m",
+    "n": 9,
+    "winrate": 88.9,
+    "pnl": 6.8,
+    "per_trade": 0.75,
+    "wf": [
+      0.562,
+      0.9,
+      0,
+      0.9
+    ],
+    "verdict": "❌ D",
+    "why": "muestra insuficiente (n<40)"
+  },
+  {
+    "name": "E130-SHORT",
+    "hyp": "E130 SHORT: E31 + c[i]>max(c[i-10:i]) (precio en máximo absoluto 10v — agotamiento extremo, no quedan compradores)",
+    "n": 18,
+    "winrate": 88.9,
+    "pnl": 13.5,
+    "per_trade": 0.75,
+    "wf": [
+      0.45,
+      0.7071,
+      0.9,
+      0
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E131-SHORT",
+    "hyp": "E131 SHORT: E31 + RSI(14)>85 AND RSI(7)>90 (confluencia RSI14+RSI7, doble sobrecompra)",
+    "n": 18,
+    "winrate": 88.9,
+    "pnl": 13.5,
+    "per_trade": 0.75,
+    "wf": [
+      0.45,
+      0.7071,
+      0.9,
+      0
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E132-SHORT",
+    "hyp": "E132 SHORT: E31 + StochRSI(14)>90 (RSI en extremo superior de su rango reciente, menos restrictivo que E124)",
+    "n": 41,
+    "winrate": 87.8,
+    "pnl": 30.1,
+    "per_trade": 0.7354,
+    "wf": [
+      0.9,
+      0.9,
+      0.5885,
+      0.7313
+    ],
+    "verdict": "🥈 B"
+  },
+  {
+    "name": "E133-SHORT",
+    "hyp": "E133 SHORT: E31 + TP=1.5/SL=0.75 (ratio 2:1 más amplio que E100, escalera PnL)",
+    "n": 41,
+    "winrate": 75.6,
+    "pnl": 39.0,
+    "per_trade": 0.9512,
+    "wf": [
+      1.5,
+      1.5,
+      0.6346,
+      0.7969
+    ],
+    "verdict": "🥈 B"
+  },
+  {
+    "name": "E129-SHORT",
+    "hyp": "E129 SHORT: E31 en velas 1m (microestructura rápida, climax ultra-corto)",
+    "n": 9,
+    "winrate": 88.9,
+    "pnl": 6.8,
+    "per_trade": 0.75,
+    "wf": [
+      0.5625,
+      0.9,
+      0,
+      0.9
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E134-SHORT",
+    "hyp": "E134 SHORT: E31 + horizon=1 (cierre a 5min, reversión ultra-rápida)",
+    "n": 41,
+    "winrate": 87.8,
+    "pnl": 30.1,
+    "per_trade": 0.7354,
+    "wf": [
+      0.9,
+      0.9,
+      0.5885,
+      0.7313
+    ],
+    "verdict": "🥈 B"
+  },
+  {
+    "name": "E135-SHORT",
+    "hyp": "E135 SHORT: E31 + RSI(21)>70 (tendencia de fondo alcista confirmada, climax en tendencia fuerte)",
+    "n": 41,
+    "winrate": 87.8,
+    "pnl": 30.1,
+    "per_trade": 0.7354,
+    "wf": [
+      0.9,
+      0.9,
+      0.5885,
+      0.7313
+    ],
+    "verdict": "🥈 B"
+  },
+  {
+    "name": "E136-SHORT",
+    "hyp": "E136 SHORT: E31 en velas 15m (macroestructura, evitar ruido de 5m)",
+    "n": 68,
+    "winrate": 80.9,
+    "pnl": 43.6,
+    "per_trade": 0.6419,
+    "wf": [
+      0.7962,
+      0.7773,
+      0.4275,
+      0.675
+    ],
+    "verdict": "🥈 B"
+  },
+  {
+    "name": "E137-SHORT",
+    "hyp": "E137 SHORT: E31 + EMA9[i]>EMA9[i-3] (EMA9 acelerando, momentum real antes del agotamiento)",
+    "n": 41,
+    "winrate": 87.8,
+    "pnl": 30.1,
+    "per_trade": 0.7354,
+    "wf": [
+      0.9,
+      0.9,
+      0.5885,
+      0.7313
+    ],
+    "verdict": "🥈 B"
+  },
+  {
+    "name": "E137-SHORT",
+    "hyp": "E137 SHORT: E31 + EMA9[i]>EMA9[i-3] (EMA9 acelerando, momentum real antes del agotamiento)",
+    "n": 18,
+    "winrate": 88.9,
+    "pnl": 13.5,
+    "per_trade": 0.75,
+    "wf": [
+      0.45,
+      0.7071,
+      0.9,
+      0
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E138-LONG",
+    "hyp": "E138 LONG: simétrico a E31 — VolClimax 3x + caída >5% + RSI<15 (agotamiento bajista)",
+    "n": 12,
+    "winrate": 75.0,
+    "pnl": 6.8,
+    "per_trade": 0.5625,
+    "wf": [
+      0.9,
+      0.3214,
+      0.9,
+      0.9
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E139-SHORT",
+    "hyp": "E139 SHORT: E31 + RSI(14)>87 (RSI más estricto, entre E31 y E14)",
+    "n": 34,
+    "winrate": 91.2,
+    "pnl": 26.5,
+    "per_trade": 0.7809,
+    "wf": [
+      0.9,
+      0.9,
+      0.6545,
+      0.7962
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E140-SHORT",
+    "hyp": "E140 SHORT: E31 + aceleración precio (dist 3v > 1.5x avg 20v) — pánico comprador",
+    "n": 18,
+    "winrate": 88.9,
+    "pnl": 13.5,
+    "per_trade": 0.75,
+    "wf": [
+      0.45,
+      0.7071,
+      0.9,
+      0
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E141-SHORT",
+    "hyp": "E141 SHORT: E31 + aceleración precio (dist 3v > 1.3x avg 20v) — menos estricto, más muestras",
+    "n": 18,
+    "winrate": 88.9,
+    "pnl": 13.5,
+    "per_trade": 0.75,
+    "wf": [
+      0.45,
+      0.7071,
+      0.9,
+      0
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E142-SHORT",
+    "hyp": "E142 SHORT: Divergencia volumen/precio — precio máximo alto + volumen < máximo previo (agotamiento)",
+    "n": 56,
+    "winrate": 42.9,
+    "pnl": 7.0,
+    "per_trade": 0.1258,
+    "wf": [
+      -0.0578,
+      0.6914,
+      -0.18,
+      0.317
+    ],
+    "verdict": "🥈 B"
+  },
+  {
+    "name": "E14-SHORT",
+    "hyp": "E14 SHORT: E9 + RSI>88 (umbral aún más estricto)",
+    "n": 36,
+    "winrate": 94.4,
+    "pnl": 26.2,
+    "per_trade": 0.7278,
+    "wf": [
+      0.8,
+      0.8,
+      0.6818,
+      0.7071
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E143-SHORT",
+    "hyp": "E143 SHORT: E13 + TP=0.7/SL=0.45 (ratio 1.56:1, más señales base que E31)",
+    "n": 21,
+    "winrate": 95.2,
+    "pnl": 13.5,
+    "per_trade": 0.6452,
+    "wf": [
+      0.7,
+      0.5357,
+      0.7,
+      0.7
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E144-SHORT",
+    "hyp": "E144 SHORT: E29 + TP=0.8/SL=0.5 (ratio 1.6:1, TP menor → más trades certeros)",
+    "n": 18,
+    "winrate": 88.9,
+    "pnl": 11.8,
+    "per_trade": 0.6556,
+    "wf": [
+      0.3667,
+      0.6143,
+      0.8,
+      0
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E145-SHORT",
+    "hyp": "E145 SHORT: E31 + rng > 6% (rango más extremo que E31 5%, climax más violento)",
+    "n": 35,
+    "winrate": 88.6,
+    "pnl": 26.1,
+    "per_trade": 0.7457,
+    "wf": [
+      0.9,
+      0.9,
+      0.5625,
+      0.7962
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E114-SHORT",
+    "hyp": "E114 SHORT: E31 + precio 5m > max(high 15m últimas 12 velas) — lead-lag con precio, no RSI",
+    "n": 0,
+    "winrate": 0,
+    "pnl": 0,
+    "per_trade": 0,
+    "wf": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E120-SHORT",
+    "hyp": "E120 SHORT: E31 + Bollinger %B > 1.0 (precio sobre banda superior, sobrecompra dinámica adaptada a volatilidad)",
+    "n": 38,
+    "winrate": 89.5,
+    "pnl": 28.8,
+    "per_trade": 0.7579,
+    "wf": [
+      0.9,
+      0.9,
+      0.6545,
+      0.7313
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E146-SHORT",
+    "hyp": "E146 SHORT: E31 + RSI(7) cruzando por debajo de RSI(14) en sobrecompra — divergencia RSI rápido-lento, giro temprano de agotamiento",
+    "n": 0,
+    "winrate": 0,
+    "pnl": 0,
+    "per_trade": 0,
+    "wf": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E147-SHORT",
+    "hyp": "E147 SHORT: E31 + RVOL(100) entre 2.0-6.0 — volumen relativo a largo plazo, climax genuino sin blow-off",
+    "n": 2,
+    "winrate": 100.0,
+    "pnl": 1.8,
+    "per_trade": 0.9,
+    "wf": [
+      0,
+      0.9,
+      0.9,
+      0
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E148-SHORT",
+    "hyp": "E148 SHORT: E31 + mecha superior > 1% (rechazo en el high del climax, presión vendedora apareciendo)",
+    "n": 29,
+    "winrate": 89.7,
+    "pnl": 22.0,
+    "per_trade": 0.7603,
+    "wf": [
+      0.9,
+      0.9,
+      0.6,
+      0.7773
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E149-SHORT",
+    "hyp": "E149 SHORT: E31 + TP=1.3/SL=0.65 (ratio 2:1, sweet spot entre E31 0.9/0.45 y E133 1.5/0.75)",
+    "n": 41,
+    "winrate": 78.0,
+    "pnl": 35.8,
+    "per_trade": 0.872,
+    "wf": [
+      1.3,
+      1.3,
+      0.55,
+      0.8125
+    ],
+    "verdict": "🥈 B"
+  },
+  {
+    "name": "E150-SHORT",
+    "hyp": "E150 SHORT: E31 + decaimiento momentum (cuerpo vela actual < cuerpo vela previa, ambas verdes) — agotamiento preciso",
+    "n": 8,
+    "winrate": 87.5,
+    "pnl": 5.9,
+    "per_trade": 0.7313,
+    "wf": [
+      0.9,
+      0.9,
+      0.225,
+      0.9
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E151-SHORT",
+    "hyp": "E151 SHORT: E31 con rng > 4.5% (sweet spot entre E13 4% y E31 5%)",
+    "n": 44,
+    "winrate": 84.1,
+    "pnl": 30.1,
+    "per_trade": 0.6852,
+    "wf": [
+      0.9,
+      0.63,
+      0.5885,
+      0.7313
+    ],
+    "verdict": "🥈 B"
+  },
+  {
+    "name": "E152-SHORT",
+    "hyp": "E152 SHORT: E31 + sesión NY/London (13:00-22:00 UTC, alta liquidez)",
+    "n": 16,
+    "winrate": 87.5,
+    "pnl": 11.7,
+    "per_trade": 0.7313,
+    "wf": [
+      0,
+      0.9,
+      0.63,
+      0.7071
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E153-SHORT",
+    "hyp": "E153 SHORT: E151 (rng>4.5%) + RSI>86 (híbrido: más muestras que E31, más calidad que E151)",
+    "n": 40,
+    "winrate": 85.0,
+    "pnl": 27.9,
+    "per_trade": 0.6975,
+    "wf": [
+      0.9,
+      0.6,
+      0.6545,
+      0.72
+    ],
+    "verdict": "🥈 B"
+  },
+  {
+    "name": "E160-SHORT",
+    "hyp": "E160 SHORT: E31 + vol[i-1] > 2x avgv (volumen alto sostenido 2 velas, climax con sustento)",
+    "n": 28,
+    "winrate": 89.3,
+    "pnl": 21.1,
+    "per_trade": 0.7554,
+    "wf": [
+      0.9,
+      0.9,
+      0.63,
+      0.731
+    ],
+    "verdict": "❌ D",
+    "note": "n<40, wr Y PnL > E31 — POTENCIAL, falta muestra"
+  },
+  {
+    "name": "E154-SHORT",
+    "hyp": "E154 SHORT: E31 + RSI(7)>90 (RSI corto plazo en extremo sobrecompra)",
+    "n": 42,
+    "winrate": 85.7,
+    "pnl": 29.7,
+    "per_trade": 0.7071,
+    "wf": [
+      0.63,
+      0.9,
+      0.5885,
+      0.7313
+    ],
+    "verdict": "🥈 B"
+  },
+  {
+    "name": "E155-SHORT",
+    "hyp": "E155 SHORT: E31 + Bollinger %B > 1.0 (precio sobre banda superior en climax = sobre-extension estadistica)",
+    "n": 39,
+    "winrate": 87.2,
+    "pnl": 28.3,
+    "per_trade": 0.7269,
+    "wf": [
+      0.63,
+      0.9,
+      0.6545,
+      0.7313
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E128-SHORT",
+    "hyp": "E128 SHORT: E31 en velas 1m (micro-ruido, ultima dimension temporal sin explorar)",
+    "n": 9,
+    "winrate": 88.9,
+    "pnl": 6.8,
+    "per_trade": 0.75,
+    "wf": [
+      0.5625,
+      0.9,
+      0,
+      0.9
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E161-SHORT",
+    "hyp": "E161 SHORT: E31 + ATR(14) > 0.8% del precio (climax solo en contexto de alta volatilidad absoluta, no micro-ruido)",
+    "n": 18,
+    "winrate": 88.9,
+    "pnl": 13.5,
+    "per_trade": 0.75,
+    "wf": [
+      0.45,
+      0.7071,
+      0.9,
+      0
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E156-SHORT",
+    "hyp": "E156 SHORT: E31 + solo operar en sesión 00:00-06:00 UTC (madrugada asiática, baja liquidez) — ¿el edge mejora en horas de alta liquidez?",
+    "n": 9,
+    "winrate": 66.7,
+    "pnl": 4.0,
+    "per_trade": 0.45,
+    "wf": [
+      0,
+      0,
+      0.225,
+      0.63
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E162-SHORT",
+    "hyp": "E162 SHORT: E31 + EMA9 < EMA21 (tendencia corta bajista en sobrecompra — momentum girando)",
+    "n": 0,
+    "winrate": 0,
+    "pnl": 0,
+    "per_trade": 0,
+    "wf": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E163-SHORT",
+    "hyp": "E163 SHORT: E31 + RSI(21)>78 (sobrecompra confirmada en RSI largo, sweet spot entre E135>70 y E99>82)",
+    "n": 18,
+    "winrate": 88.9,
+    "pnl": 13.5,
+    "per_trade": 0.75,
+    "wf": [
+      0.45,
+      0.7071,
+      0.9,
+      0
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E164-SHORT",
+    "hyp": "E164 SHORT: E31 + TP=1.6/SL=0.8 (ratio 2:1, continuar escalera PnL más allá de E133 1.5/0.75)",
+    "n": 41,
+    "winrate": 73.2,
+    "pnl": 39.2,
+    "per_trade": 0.9561,
+    "wf": [
+      1.6,
+      1.6,
+      0.4923,
+      0.85
+    ],
+    "verdict": "🥈 B"
+  },
+  {
+    "name": "E165-SHORT",
+    "hyp": "E165 SHORT: E31 + StochRSI(14) > 95 (RSI en extremo de su rango reciente, señal temprana de agotamiento)",
+    "n": 30,
+    "winrate": 83.3,
+    "pnl": 20.2,
+    "per_trade": 0.675,
+    "wf": [
+      0.5625,
+      0.5625,
+      0.6545,
+      0.9
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E166-SHORT",
+    "hyp": "E166 SHORT: E31 + RSI(14)-RSI(7) < -3 (divergencia RSI rápido-lento en sobrecompra, momentum agotándose)",
+    "n": 0,
+    "winrate": 0,
+    "pnl": 0,
+    "per_trade": 0,
+    "wf": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E167-SHORT",
+    "hyp": "E167 SHORT: E31 + TP=0.75/SL=0.45 (ratio 1.67:1, sweet spot entre E31 2:1 y E101 1.33:1)",
+    "n": 41,
+    "winrate": 87.8,
+    "pnl": 24.8,
+    "per_trade": 0.6037,
+    "wf": [
+      0.75,
+      0.75,
+      0.473,
+      0.6
+    ],
+    "verdict": "🥈 B"
+  },
+  {
+    "name": "E167-SHORT",
+    "hyp": "E167 SHORT: E31 + TP=0.75/SL=0.45 (ratio 1.67:1, sweet spot entre E31 2:1 y E101 1.33:1)",
+    "n": 41,
+    "winrate": 87.8,
+    "pnl": 24.8,
+    "per_trade": 0.6037,
+    "wf": [
+      0.75,
+      0.75,
+      0.4731,
+      0.6
+    ],
+    "verdict": "🥈 B"
+  },
+  {
+    "name": "E170-SHORT",
+    "hyp": "E170 SHORT: E31 + ratio vol bajista/alcista últimas 10v > 0.8 (book pressure proxy — presión vendedora latente refuerza reversión)",
+    "n": 4,
+    "winrate": 75.0,
+    "pnl": 2.2,
+    "per_trade": 0.5625,
+    "wf": [
+      0.9,
+      0,
+      0,
+      0.225
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E171-SHORT",
+    "hyp": "E171 SHORT: E31 + EMA50 pendiente bajista (ema50[i]<ema50[i-5]) — tendencia de medio plazo ya es bajista, refuerza reversión",
+    "n": 0,
+    "winrate": 0,
+    "pnl": 0,
+    "per_trade": 0,
+    "wf": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E176-SHORT",
+    "hyp": "E176 SHORT: E31 + vol[i-1]/avgv entre 0.8-2.0 (vela previa sin climax, climax repentino) — la vela previa tuvo volumen normal, el climax actual es un evento súbito",
+    "n": 9,
+    "winrate": 77.8,
+    "pnl": 5.4,
+    "per_trade": 0.6,
+    "wf": [
+      0,
+      0.9,
+      0.45,
+      0.63
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E177-SHORT",
+    "hyp": "E177 SHORT: E31 + vol[i]>1.5*vol[i-1] AND vol[i-1]>1.5*vol[i-2] (aceleración volumen 2v estricta, pánico creciente)",
+    "n": 9,
+    "winrate": 100.0,
+    "pnl": 8.1,
+    "per_trade": 0.9,
+    "wf": [
+      0.9,
+      0.9,
+      0.9,
+      0.9
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E178-SHORT",
+    "hyp": "E178 SHORT: E31 + EMA21 pendiente alcista (ema21[i]>ema21[i-3]) — tendencia de corto plazo acelerando",
+    "n": 18,
+    "winrate": 88.9,
+    "pnl": 13.5,
+    "per_trade": 0.75,
+    "wf": [
+      0.45,
+      0.7071,
+      0.9,
+      0
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E179-SHORT",
+    "hyp": "E179 SHORT: E31 con horizonte=4 (dar más tiempo a la reversión, 20min en vez de 15min)",
+    "n": 41,
+    "winrate": 87.8,
+    "pnl": 30.1,
+    "per_trade": 0.7354,
+    "wf": [
+      0.9,
+      0.9,
+      0.5885,
+      0.7313
+    ],
+    "verdict": "🥈 B"
+  },
+  {
+    "name": "E180-SHORT",
+    "hyp": "E180 SHORT: E31 + RVOL(50)>2.5x (volumen relativo a medio plazo, climax genuino)",
+    "n": 30,
+    "winrate": 83.3,
+    "pnl": 20.2,
+    "per_trade": 0.675,
+    "wf": [
+      0.5625,
+      0.5625,
+      0.6545,
+      0.9
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E180-SHORT",
+    "hyp": "E180 SHORT: E31 + RVOL(50)>2.5x (volumen relativo a medio plazo, climax genuino)",
+    "n": 41,
+    "winrate": 87.8,
+    "pnl": 30.1,
+    "per_trade": 0.7354,
+    "wf": [
+      0.9,
+      0.9,
+      0.5885,
+      0.7313
+    ],
+    "verdict": "🥈 B"
+  },
+  {
+    "name": "E181-SHORT",
+    "hyp": "E181 SHORT: E31 + RSI(14) 5m>85 AND RSI(14) 15m>75 (confluencia multi-timeframe asimétrica, señal temprana de agotamiento)",
+    "n": 0,
+    "winrate": 0,
+    "pnl": 0,
+    "per_trade": 0,
+    "wf": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E156-SHORT",
+    "hyp": "E156 SHORT: E31 + StochRSI(14)>95 (RSI en extremo de su rango reciente) — filtro de calidad",
+    "n": 9,
+    "winrate": 66.7,
+    "pnl": 4.0,
+    "per_trade": 0.45,
+    "wf": [
+      0,
+      0,
+      0.225,
+      0.63
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E182-SHORT",
+    "hyp": "E182 SHORT: E31 + TP=1.6/SL=0.8 (ratio 2:1, más amplio que E133 1.5/0.75) — extender sweet spot PnL",
+    "n": 41,
+    "winrate": 73.2,
+    "pnl": 39.2,
+    "per_trade": 0.9561,
+    "wf": [
+      1.6,
+      1.6,
+      0.4923,
+      0.85
+    ],
+    "verdict": "🥈 B"
+  },
+  {
+    "name": "E182-SHORT",
+    "hyp": "E182 SHORT: E31 + TP=1.6/SL=0.8 (ratio 2:1, más amplio que E133 1.5/0.75) — extender sweet spot PnL",
+    "n": 41,
+    "winrate": 73.2,
+    "pnl": 39.2,
+    "per_trade": 0.9561,
+    "wf": [
+      1.6,
+      1.6,
+      0.4923,
+      0.85
+    ],
+    "verdict": "🥈 B"
+  },
+  {
+    "name": "E183",
+    "hyp": "E183: E9 combinado + rng>4.5% (campeón E9 con sweet spot de rango) — superar 85% wr",
+    "n": 39,
+    "winrate": 84.6,
+    "pnl": 23.4,
+    "per_trade": 0.6,
+    "wf": [
+      0.54,
+      0.4286,
+      0.8,
+      0.54
+    ],
+    "verdict": "❌ D"
+  },
+  {
+    "name": "E184",
+    "hyp": "E184: E9 combinado + RSI>83/<17 (subir umbral RSI para mejorar calidad) — superar 85% wr",
+    "n": 44,
+    "winrate": 84.1,
+    "pnl": 26.1,
+    "per_trade": 0.5932,
+    "wf": [
+      0.5833,
+      0.4941,
+      0.8,
+      0.4286
+    ],
+    "verdict": "🥈 B"
+  },
+  {
+    "name": "E185",
+    "hyp": "E185: E9 combinado + TP=0.7/SL=0.4 (ratio 1.75:1, TP más cercano) — superar 85% wr",
+    "n": 47,
+    "winrate": 89.4,
+    "pnl": 27.4,
+    "per_trade": 0.583,
+    "wf": [
+      0.7,
+      0.5059,
+      0.7,
+      0.3857
+    ],
+    "verdict": "🥈 B"
+  },
+  {
+    "name": "E186-SHORT",
+    "hyp": "E186 SHORT: E31 + body_ratio>0.6 (cuerpo sólido >60% del rango, impulso genuino vs pin bar)",
+    "n": 12,
+    "winrate": 83.3,
+    "pnl": 8.1,
+    "per_trade": 0.675,
+    "wf": [
+      0.225,
+      0.675,
+      0.9,
+      0
+    ],
+    "verdict": "❌ D"
+  }
+]

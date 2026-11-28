@@ -5,3 +5,15 @@ wake-mcp/
 */node_modules/
 *.msg
 state/
+
+# Snapshot 2026-11-27: secretos, transcripts y estado local
+config.yaml
+wake-mcp/
+*.transcript.jsonl
+*.log
+__pycache__/
+*.pyc
+.bak-*
+*.bak-*
+state/
+nul

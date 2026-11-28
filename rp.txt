@@ -1,0 +1,349 @@
+- generic [ref=f61e2]:
+  - generic [ref=f61e2046]:
+    - generic [ref=f61e2047]:
+      - img [ref=f61e2049] [cursor=pointer]
+      - img "Binance Square" [ref=f61e2052] [cursor=pointer]
+    - generic [ref=f61e2053]:
+      - generic [ref=f61e2056]:
+        - generic [ref=f61e2057]: Auto Translation
+        - switch "switch" [checked] [ref=f61e2058] [cursor=pointer]
+      - generic [ref=f61e2060] [cursor=pointer]
+      - generic [ref=f61e2067] [cursor=pointer]
+  - generic [ref=f61e2070]:
+    - generic [ref=f61e2072]:
+      - generic [ref=f61e2073]:
+        - link "Discover" [ref=f61e2074] [cursor=pointer]:
+          - /url: /en/square
+        - link "Following" [ref=f61e2080] [cursor=pointer]:
+          - /url: /en/square?tab=Following
+        - link "News" [ref=f61e2086] [cursor=pointer]:
+          - /url: /en/square/news/all
+        - link "Stocks" [ref=f61e2093] [cursor=pointer]:
+          - /url: /en/square/stock
+        - link "1 Notification" [ref=f61e2101] [cursor=pointer]:
+          - /url: /en/square/notifications
+          - generic [ref=f61e2102]: "1"
+          - generic [ref=f61e2106]: Notification
+        - link "Profile" [ref=f61e2108] [cursor=pointer]:
+          - /url: /en/square/profile/libertadf
+        - link "Bookmarks" [ref=f61e2114] [cursor=pointer]:
+          - /url: /en/square/bookmark
+        - link "Chats" [ref=f61e2120] [cursor=pointer]:
+          - /url: /en/square/chat
+        - link "History" [ref=f61e2126] [cursor=pointer]:
+          - /url: /en/square/settings/browserHistory
+        - link "Creator Center" [ref=f61e2133] [cursor=pointer]:
+          - /url: /en/square/creator-center/home
+        - link "Copy Trading" [ref=f61e2139] [cursor=pointer]:
+          - /url: /en/copy-trading/copy-management
+        - link "Settings" [ref=f61e2145] [cursor=pointer]:
+          - /url: /en/square/settings
+      - button "Post" [ref=f61e2153] [cursor=pointer]
+      - generic [ref=f61e2160] [cursor=pointer]:
+        - generic "Holli Respes KnOn" [ref=f61e2161]
+        - generic "@LibertadF" [ref=f61e2162]
+    - generic [ref=f61e2167]:
+      - generic [ref=f61e2170] [cursor=pointer]
+      - generic [ref=f61e2173]:
+        - heading "redpacket" [level=1] [ref=f61e2177]
+        - generic [ref=f61e2178]:
+          - generic [ref=f61e2179]: 2.1M views
+          - generic [ref=f61e2180]: 22,429 Discussing
+        - button "Join the discussion" [ref=f61e2182] [cursor=pointer]
+      - tablist [ref=f61e2187]:
+        - tab "Hot" [selected] [ref=f61e2188] [cursor=pointer]
+        - tab "Latest" [ref=f61e2189] [cursor=pointer]
+      - generic [ref=f61e2191]:
+        - generic [ref=f61e2195] [cursor=pointer]:
+          - link [ref=f61e2199]:
+            - /url: /en/square/profile/y607
+          - generic [ref=f61e2202]:
+            - generic [ref=f61e2207]:
+              - link "TradeWithYota" [ref=f61e2209]:
+                - /url: /en/square/profile/y607
+              - generic [ref=f61e2210]:
+                - generic [ref=f61e2215]: ·
+                - generic [ref=f61e2216]: Sep 26
+            - generic [ref=f61e2224]:
+              - generic [ref=f61e2226]:
+                - generic [ref=f61e2228]:
+                  - text: "🎁 WEEKEND RED PACKET QUIZ 🧧Let’s test your crypto knowledge! 👀Q: Which cryptocurrency is known as “digital gold”? 🪙A) EthereumB) BitcoinC) SolanaD) XRP👇 Drop your answer in the comments!Good luck & enjoy your weekend! 🔥"
+                  - link "#crypto" [ref=f61e2229]:
+                    - /url: /square/hashtag/crypto
+                  - link "#bitcoin" [ref=f61e2230]:
+                    - /url: /square/hashtag/bitcoin
+                  - link "#Binance" [ref=f61e2231]:
+                    - /url: /square/hashtag/Binance
+                  - link "#redpacket" [ref=f61e2232]:
+                    - /url: /square/hashtag/redpacket
+                  - text: "#quiz"
+                - generic [ref=f61e2233]: View More
+              - link "BTC +1.22%" [ref=f61e2235]:
+                - /url: /en/trade/BTC_USDT?contentId=370748001978602
+                - generic [ref=f61e2236]:
+                  - generic [ref=f61e2237]: BTC
+                  - generic [ref=f61e2238]: +1.22%
+            - generic [ref=f61e2240]:
+              - generic [ref=f61e2241]: "luckycherry34:"
+              - text: Bitcoin
+            - generic [ref=f61e2244]:
+              - generic [ref=f61e2245]: "330"
+              - generic [ref=f61e2255]: "2"
+              - generic [ref=f61e2263]: "21"
+              - generic [ref=f61e2272]: 1.3k
+        - generic [ref=f61e2294] [cursor=pointer]:
+          - link [ref=f61e2298]:
+            - /url: /en/square/profile/square-creator-719ca9a9e48e
+          - generic [ref=f61e2301]:
+            - generic [ref=f61e2306]:
+              - link "ehabbob123" [ref=f61e2308]:
+                - /url: /en/square/profile/square-creator-719ca9a9e48e
+              - generic [ref=f61e2309]:
+                - generic [ref=f61e2314]: ·
+                - generic [ref=f61e2315]: Sep 25
+            - generic [ref=f61e2323]:
+              - generic [ref=f61e2324]:
+                - generic [ref=f61e2325]: Article
+                - generic [ref=f61e2339]:
+                  - heading "More than 10 days have passed and the issue has not been resolved yet" [level=3] [ref=f61e2341]
+                  - generic [ref=f61e2342]: I am facing an annoying error message that says "My account is not eligible to claim this red envelope at the moment according to the event terms, even though I use the platform legally and fully comply with all terms and conditions. $NVDAB $NVDA.US Please ask the technical support team or the event officials to clarify the reason for this issue and resolve it as soon as possible. This delay is unjustifiable after this long period. $AAPL.US
+              - generic [ref=f61e2344]:
+                - link "NVDAB +0.90%" [ref=f61e2345]:
+                  - /url: /en/trade/NVDAB_USDT?contentId=370651443764248
+                  - generic [ref=f61e2346]:
+                    - generic [ref=f61e2347]: NVDAB
+                    - generic [ref=f61e2348]: +0.90%
+                - generic [ref=f61e2350]:
+                  - generic [ref=f61e2351]: AAPL
+                  - generic [ref=f61e2352]: US
+                  - generic [ref=f61e2353]: +0.00%
+                - generic [ref=f61e2355]:
+                  - generic [ref=f61e2356]: NVDA
+                  - generic [ref=f61e2357]: US
+                  - generic [ref=f61e2358]: +0.08%
+            - generic [ref=f61e2360]:
+              - generic [ref=f61e2361]: "Carmelia Crofts orc0:"
+              - text: شكراً ياخوي
+            - generic [ref=f61e2364]:
+              - generic [ref=f61e2365]: "6"
+              - generic [ref=f61e2372]: "2"
+              - generic [ref=f61e2380]: "4"
+              - generic [ref=f61e2389]: 2.6k
+        - generic [ref=f61e2411] [cursor=pointer]:
+          - link [ref=f61e2415]:
+            - /url: /en/square/profile/square-creator-19df32625820d
+          - generic [ref=f61e2418]:
+            - generic [ref=f61e2423]:
+              - link "Hassan Tader" [ref=f61e2425]:
+                - /url: /en/square/profile/square-creator-19df32625820d
+              - generic [ref=f61e2426]:
+                - generic [ref=f61e2431]: ·
+                - generic [ref=f61e2432]: Sep 24
+            - generic [ref=f61e2444]:
+              - link "#redpacket" [ref=f61e2445]:
+                - /url: /square/hashtag/redpacket
+              - text: "What's happened 😭 on my claiming who knows about? AND what I Do?I am also facing this eligibility error while trying to claim red packets. Does anyone know why this is happening and how to fix it? Any help or guidance would be appreciated! 👇#RedPacket #BinanceSquare"
+              - link "#Help" [ref=f61e2446]:
+                - /url: /square/hashtag/Help
+            - generic [ref=f61e2449]:
+              - generic [ref=f61e2461]: "4"
+              - generic [ref=f61e2470]: 1.2k
+        - generic [ref=f61e2492] [cursor=pointer]:
+          - link [ref=f61e2496]:
+            - /url: /en/square/profile/sojibrayhan
+          - generic [ref=f61e2499]:
+            - generic [ref=f61e2504]:
+              - link "Sojib Rayhan" [ref=f61e2506]:
+                - /url: /en/square/profile/sojibrayhan
+              - generic [ref=f61e2507]:
+                - generic [ref=f61e2512]: ·
+                - generic [ref=f61e2513]: Sep 23
+            - generic [ref=f61e2523]:
+              - generic [ref=f61e2525]:
+                - text: "🧧 Binance Red Packet Error? Quick Fix!💡Seeing \"Your account is not eligible to claim this red envelope...\"? ❌ Don't worry, your account is safe! This is just a temporary security cooldown. 🛡️How to Fix It Fast:👇⏳ Take a 48H Break: Stop clicking red packets for 2–3 days. Continual trying will only extend your block.🔌 Turn Off VPN: Dynamic IPs flag your account. Use your native mobile data or home Wi-Fi.⚡ Stop Speed-Clicking: Clicking too fast makes you look like a bot. Keep a normal pace.🆔 Check KYC: Ensure your Binance Identity Verification is fully complete.Give it a few days to reset automatically! 🤝"
+                - link "#Binance" [ref=f61e2526]:
+                  - /url: /square/hashtag/Binance
+                - link "#RedPacket" [ref=f61e2527]:
+                  - /url: /square/hashtag/RedPacket
+                - link "#CryptoTips" [ref=f61e2528]:
+                  - /url: /square/hashtag/CryptoTips
+                - link "#BinanceSquareFamily" [ref=f61e2529]:
+                  - /url: /square/hashtag/BinanceSquareFamily
+              - generic [ref=f61e2530]: View More
+            - generic [ref=f61e2537]:
+              - generic [ref=f61e2538]: "hawk132:"
+              - text: B6SE741A
+            - generic [ref=f61e2541]:
+              - generic [ref=f61e2542]: "5"
+              - generic [ref=f61e2549]: "3"
+              - generic [ref=f61e2557]: "8"
+              - generic [ref=f61e2566]: 2.5k
+        - generic [ref=f61e2588] [cursor=pointer]:
+          - link [ref=f61e2592]:
+            - /url: /en/square/profile/sachanna
+          - generic [ref=f61e2596]:
+            - generic [ref=f61e2601]:
+              - link "Sienna Leo-你真棒-带我走" [ref=f61e2603]:
+                - /url: /en/square/profile/sachanna
+              - generic [ref=f61e2604]:
+                - generic [ref=f61e2605]: ·
+                - generic [ref=f61e2606]: Sep 19
+            - generic [ref=f61e2614]:
+              - generic [ref=f61e2616]:
+                - generic [ref=f61e2618]:
+                  - text: "🚨 “NOT ELIGIBLE” AGAIN? Your Binance Red Envelope May Not Be the Problem! 🧧💔Seeing “Your account is not eligible to claim this red envelope” again and again? 😔Binance Red Packets can have activity-specific eligibility, regional limits, reward caps or other campaign conditions.So before blaming your account, check the specific activity terms first. 🧧🔍If you’re seeing this repeatedly, you’re definitely not alone. 👀The real question: Why is your account suddenly ineligible? 🤔"
+                  - link "#GrowWithSAC" [ref=f61e2619]:
+                    - /url: /square/hashtag/GrowWithSAC
+                  - link "#Binance" [ref=f61e2620]:
+                    - /url: /square/hashtag/Binance
+                  - link "#RedPacket" [ref=f61e2621]:
+                    - /url: /square/hashtag/RedPacket
+                  - link "#BinanceSquare" [ref=f61e2622]:
+                    - /url: /square/hashtag/BinanceSquare
+                  - text: $AR $XTZ $ZAMA
+                - generic [ref=f61e2623]: View More
+              - generic [ref=f61e2629]:
+                - link "AR +4.38%" [ref=f61e2630]:
+                  - /url: /en/trade/AR_USDT?contentId=368386330771707
+                  - generic [ref=f61e2631]:
+                    - generic [ref=f61e2632]: AR
+                    - generic [ref=f61e2633]: +4.38%
+                - link "XTZ +1.76%" [ref=f61e2634]:
+                  - /url: /en/trade/XTZ_USDT?contentId=368386330771707
+                  - generic [ref=f61e2635]:
+                    - generic [ref=f61e2636]: XTZ
+                    - generic [ref=f61e2637]: +1.76%
+                - link "ZAMA -3.86%" [ref=f61e2638]:
+                  - /url: /en/trade/ZAMA_USDT?contentId=368386330771707
+                  - generic [ref=f61e2639]:
+                    - generic [ref=f61e2640]: ZAMA
+                    - generic [ref=f61e2641]: "-3.86%"
+            - generic [ref=f61e2643]:
+              - generic [ref=f61e2644]: "Lonnie Namm oKSe:"
+              - text: thank
+            - generic [ref=f61e2647]:
+              - generic [ref=f61e2648]: "10"
+              - generic [ref=f61e2655]: "1"
+              - generic [ref=f61e2663]: "11"
+              - generic [ref=f61e2672]: 3k
+        - generic [ref=f61e2694] [cursor=pointer]:
+          - link [ref=f61e2698]:
+            - /url: /en/square/profile/square-creator-278591073ae8a
+          - generic [ref=f61e2701]:
+            - generic [ref=f61e2706]:
+              - link "Ayeza998" [ref=f61e2708]:
+                - /url: /en/square/profile/square-creator-278591073ae8a
+              - generic [ref=f61e2709]:
+                - generic [ref=f61e2714]: ·
+                - generic [ref=f61e2715]: Sep 18
+                - generic [ref=f61e2717]: Bullish
+            - generic [ref=f61e2728]:
+              - generic [ref=f61e2730]:
+                - text: What's happened 😭 on my claiming who knows about? AND what I Do?I am also facing this eligibility error while trying to claim red packets. Does anyone know why this is happening and how to fix it? Any help or guidance would be appreciated! 👇
+                - link "#RedPacket" [ref=f61e2731]:
+                  - /url: /square/hashtag/RedPacket
+                - link "#BinanceSquare" [ref=f61e2732]:
+                  - /url: /square/hashtag/BinanceSquare
+                - link "#Help" [ref=f61e2733]:
+                  - /url: /square/hashtag/Help
+              - generic [ref=f61e2734]: View More
+            - generic [ref=f61e2744]:
+              - generic [ref=f61e2745]: "13"
+              - generic [ref=f61e2752]: "2"
+              - generic [ref=f61e2760]: "17"
+              - generic [ref=f61e2769]: 3.2k
+    - generic [ref=f61e2803]:
+      - textbox [ref=f61e2812]:
+        - /placeholder: Search
+      - generic [ref=f61e2813]:
+        - heading "Trending Topics" [level=2] [ref=f61e2814]
+        - 'link "1 #EtherGains70.9%InQ3 105,245 views 961 Discussing" [ref=f61e2815] [cursor=pointer]':
+          - /url: /en/square/hashtag/EtherGains70.9%25InQ3
+          - generic [ref=f61e2816]:
+            - generic [ref=f61e2817]: "1"
+            - generic [ref=f61e2819]:
+              - generic [ref=f61e2820]: "#EtherGains70.9%InQ3"
+              - generic [ref=f61e2821]:
+                - generic [ref=f61e2822]: 105,245 views
+                - generic [ref=f61e2823]: 961 Discussing
+        - 'link "2 #TreasuryLetsStatesFileStablecoinCertificationsEarly 5,627 views 64 Discussing" [ref=f61e2824] [cursor=pointer]':
+          - /url: /en/square/hashtag/TreasuryLetsStatesFileStablecoinCertificationsEarly
+          - generic [ref=f61e2825]:
+            - generic [ref=f61e2826]: "2"
+            - generic [ref=f61e2828]:
+              - generic [ref=f61e2829]: "#TreasuryLetsStatesFileStablecoinCertificationsEarly"
+              - generic [ref=f61e2830]:
+                - generic [ref=f61e2831]: 5,627 views
+                - generic [ref=f61e2832]: 64 Discussing
+        - 'link "3 #US10YearYieldNears5.3% 124,485 views 1,015 Discussing" [ref=f61e2833] [cursor=pointer]':
+          - /url: /en/square/hashtag/US10YearYieldNears5.3%25
+          - generic [ref=f61e2834]:
+            - generic [ref=f61e2835]: "3"
+            - generic [ref=f61e2837]:
+              - generic [ref=f61e2838]: "#US10YearYieldNears5.3%"
+              - generic [ref=f61e2839]:
+                - generic [ref=f61e2840]: 124,485 views
+                - generic [ref=f61e2841]: 1,015 Discussing
+        - 'link "4 #DollarIndexHitsHighestSinceMay2025 27,137 views 533 Discussing" [ref=f61e2842] [cursor=pointer]':
+          - /url: /en/square/hashtag/DollarIndexHitsHighestSinceMay2025
+          - generic [ref=f61e2843]:
+            - generic [ref=f61e2844]: "4"
+            - generic [ref=f61e2846]:
+              - generic [ref=f61e2847]: "#DollarIndexHitsHighestSinceMay2025"
+              - generic [ref=f61e2848]:
+                - generic [ref=f61e2849]: 27,137 views
+                - generic [ref=f61e2850]: 533 Discussing
+        - 'link "5 #USWeeklyJoblessClaimsFallTo197000 26,764 views 440 Discussing" [ref=f61e2851] [cursor=pointer]':
+          - /url: /en/square/hashtag/USWeeklyJoblessClaimsFallTo197000
+          - generic [ref=f61e2852]:
+            - generic [ref=f61e2853]: "5"
+            - generic [ref=f61e2855]:
+              - generic [ref=f61e2856]: "#USWeeklyJoblessClaimsFallTo197000"
+              - generic [ref=f61e2857]:
+                - generic [ref=f61e2858]: 26,764 views
+                - generic [ref=f61e2859]: 440 Discussing
+        - 'link "6 #BitcoinETFsTake$6.34BillionInQ3 8,058 views 64 Discussing" [ref=f61e2860] [cursor=pointer]':
+          - /url: /en/square/hashtag/BitcoinETFsTake%246.34BillionInQ3
+          - generic [ref=f61e2861]:
+            - generic [ref=f61e2862]: "6"
+            - generic [ref=f61e2864]:
+              - generic [ref=f61e2865]: "#BitcoinETFsTake$6.34BillionInQ3"
+              - generic [ref=f61e2866]:
+                - generic [ref=f61e2867]: 8,058 views
+                - generic [ref=f61e2868]: 64 Discussing
+        - 'link "7 #KoreaProposesTokenizingStocksAndBonds 62,938 views 785 Discussing" [ref=f61e2869] [cursor=pointer]':
+          - /url: /en/square/hashtag/KoreaProposesTokenizingStocksAndBonds
+          - generic [ref=f61e2870]:
+            - generic [ref=f61e2871]: "7"
+            - generic [ref=f61e2873]:
+              - generic [ref=f61e2874]: "#KoreaProposesTokenizingStocksAndBonds"
+              - generic [ref=f61e2875]:
+                - generic [ref=f61e2876]: 62,938 views
+                - generic [ref=f61e2877]: 785 Discussing
+        - 'link "8 #MetaMaskExitsLidoValidatorsAfterSecurityIncident 159,762 views 1,505 Discussing" [ref=f61e2878] [cursor=pointer]':
+          - /url: /en/square/hashtag/MetaMaskExitsLidoValidatorsAfterSecurityIncident
+          - generic [ref=f61e2879]:
+            - generic [ref=f61e2880]: "8"
+            - generic [ref=f61e2882]:
+              - generic [ref=f61e2883]: "#MetaMaskExitsLidoValidatorsAfterSecurityIncident"
+              - generic [ref=f61e2884]:
+                - generic [ref=f61e2885]: 159,762 views
+                - generic [ref=f61e2886]: 1,505 Discussing
+        - 'link "9 #MicronBeatsEarningsLiftsGuidance 80,343 views 1,093 Discussing" [ref=f61e2887] [cursor=pointer]':
+          - /url: /en/square/hashtag/MicronBeatsEarningsLiftsGuidance
+          - generic [ref=f61e2888]:
+            - generic [ref=f61e2889]: "9"
+            - generic [ref=f61e2891]:
+              - generic [ref=f61e2892]: "#MicronBeatsEarningsLiftsGuidance"
+              - generic [ref=f61e2893]:
+                - generic [ref=f61e2894]: 80,343 views
+                - generic [ref=f61e2895]: 1,093 Discussing
+        - 'link "10 #CFTCSubmitsTwoEventContractRulesToWhiteHouse 54,925 views 814 Discussing" [ref=f61e2896] [cursor=pointer]':
+          - /url: /en/square/hashtag/CFTCSubmitsTwoEventContractRulesToWhiteHouse
+          - generic [ref=f61e2897]:
+            - generic [ref=f61e2898]: "10"
+            - generic [ref=f61e2900]:
+              - generic [ref=f61e2901]: "#CFTCSubmitsTwoEventContractRulesToWhiteHouse"
+              - generic [ref=f61e2902]:
+                - generic [ref=f61e2903]: 54,925 views
+                - generic [ref=f61e2904]: 814 Discussing

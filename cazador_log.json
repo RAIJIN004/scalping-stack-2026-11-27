@@ -1,0 +1,587 @@
+[
+ {
+  "simbolo": "AIOTUSDT",
+  "side": "LONG",
+  "qty": "2000",
+  "devz20": 2.41,
+  "hora": "2026-11-16 20:30:37",
+  "rc": 1
+ },
+ {
+  "simbolo": "AIOTUSDT",
+  "side": "LONG",
+  "qty": "2000",
+  "devz20": 2.81,
+  "hora": "2026-11-16 20:33:21",
+  "rc": 1
+ },
+ {
+  "simbolo": "BLESSUSDT",
+  "side": "SHORT",
+  "qty": "2000",
+  "devz20": -2.06,
+  "hora": "2026-11-16 21:00:43",
+  "rc": 0
+ },
+ {
+  "simbolo": "BLESSUSDT",
+  "side": "SHORT",
+  "qty": "2000",
+  "devz20": -2.28,
+  "hora": "2026-11-16 21:00:49",
+  "rc": 0
+ },
+ {
+  "simbolo": "BLESSUSDT",
+  "side": "SHORT",
+  "qty": "2000",
+  "devz20": -2.21,
+  "hora": "2026-11-16 21:10:18",
+  "rc": 0
+ },
+ {
+  "simbolo": "AIOTUSDT",
+  "side": "SHORT",
+  "qty": "2000",
+  "devz20": -2.99,
+  "hora": "2026-11-16 21:49:02",
+  "rc": 0
+ },
+ {
+  "simbolo": "AIOTUSDT",
+  "side": "SHORT",
+  "qty": "2000",
+  "devz20": -2.18,
+  "hora": "2026-11-16 22:12:50",
+  "rc": 0
+ },
+ {
+  "simbolo": "AKEUSDT",
+  "side": "SHORT",
+  "qty": "2000",
+  "devz20": -1.95,
+  "hora": "2026-11-16 22:34:36",
+  "rc": 0
+ },
+ {
+  "simbolo": "HUMAUSDT",
+  "side": "SHORT",
+  "qty": "2000",
+  "devz20": -2.28,
+  "hora": "2026-11-16 22:43:23",
+  "rc": 0
+ },
+ {
+  "simbolo": "JCTUSDT",
+  "side": "SHORT",
+  "qty": "2000",
+  "devz20": -3.09,
+  "hora": "2026-11-16 22:49:43",
+  "rc": 0
+ },
+ {
+  "simbolo": "BLESSUSDT",
+  "side": "SHORT",
+  "qty": "2000",
+  "devz20": -3.3,
+  "hora": "2026-11-16 22:57:14",
+  "rc": 0
+ },
+ {
+  "simbolo": "AKEUSDT",
+  "side": "LONG",
+  "qty": "2000",
+  "devz20": 2.27,
+  "hora": "2026-11-16 23:06:10",
+  "rc": 0
+ },
+ {
+  "simbolo": "CROSSUSDT",
+  "side": "SHORT",
+  "qty": "2000",
+  "devz20": -3.11,
+  "hora": "2026-11-16 23:24:33",
+  "rc": 0
+ },
+ {
+  "simbolo": "BLESSUSDT",
+  "side": "SHORT",
+  "qty": "2000",
+  "devz20": -2.65,
+  "hora": "2026-11-16 23:36:17",
+  "rc": 0
+ },
+ {
+  "simbolo": "BLESSUSDT",
+  "side": "SHORT",
+  "qty": "2000",
+  "devz20": -1.93,
+  "hora": "2026-11-16 23:42:58",
+  "rc": 0
+ },
+ {
+  "simbolo": "BLESSUSDT",
+  "side": "SHORT",
+  "qty": "2000",
+  "devz20": -2.19,
+  "hora": "2026-11-16 23:47:47",
+  "rc": 0
+ },
+ {
+  "simbolo": "CROSSUSDT",
+  "side": "LONG",
+  "qty": "2000",
+  "devz20": 1.89,
+  "hora": "2026-11-17 00:03:57",
+  "rc": 0
+ },
+ {
+  "simbolo": "RAREUSDT",
+  "side": "SHORT",
+  "qty": "2000",
+  "devz20": -2.19,
+  "hora": "2026-11-17 00:28:48",
+  "rc": 0
+ },
+ {
+  "simbolo": "AIOTUSDT",
+  "side": "SHORT",
+  "qty": "2000",
+  "devz20": -3.97,
+  "hora": "2026-11-17 00:39:35",
+  "rc": 0
+ },
+ {
+  "simbolo": "AKEUSDT",
+  "side": "SHORT",
+  "qty": "2000",
+  "devz20": -3.14,
+  "hora": "2026-11-17 01:04:02",
+  "rc": 0
+ },
+ {
+  "simbolo": "我踏马来了USDT",
+  "side": "LONG",
+  "qty": "2000",
+  "devz20": 3.07,
+  "hora": "2026-11-17 01:48:55",
+  "rc": 0
+ },
+ {
+  "simbolo": "HUMAUSDT",
+  "side": "SHORT",
+  "qty": "2000",
+  "devz20": -2.51,
+  "hora": "2026-11-17 01:57:18",
+  "rc": 0
+ },
+ {
+  "simbolo": "BLESSUSDT",
+  "side": "LONG",
+  "qty": "2000",
+  "devz20": 1.94,
+  "hora": "2026-11-17 02:21:01",
+  "rc": 0
+ },
+ {
+  "simbolo": "CROSSUSDT",
+  "side": "SHORT",
+  "qty": "2000",
+  "devz20": -2.3,
+  "hora": "2026-11-17 03:17:40",
+  "rc": 0
+ },
+ {
+  "simbolo": "TAUSDT",
+  "side": "SHORT",
+  "qty": "2000",
+  "devz20": -1.89,
+  "hora": "2026-11-17 03:29:19",
+  "rc": 0
+ },
+ {
+  "simbolo": "AKEUSDT",
+  "side": "LONG",
+  "qty": "2000",
+  "devz20": 3.77,
+  "hora": "2026-11-17 03:42:37",
+  "rc": 0
+ },
+ {
+  "simbolo": "ONUSDT",
+  "side": "SHORT",
+  "qty": "2000",
+  "devz20": -2.79,
+  "hora": "2026-11-17 04:20:41",
+  "rc": 0
+ },
+ {
+  "simbolo": "TAUSDT",
+  "side": "LONG",
+  "qty": "2000",
+  "devz20": 2.09,
+  "hora": "2026-11-17 04:46:13",
+  "rc": 0
+ },
+ {
+  "simbolo": "MUSDT",
+  "side": "SHORT",
+  "qty": "2000",
+  "devz20": -2.16,
+  "hora": "2026-11-17 05:44:52",
+  "rc": 0
+ },
+ {
+  "simbolo": "MAGMAUSDT",
+  "side": "SHORT",
+  "qty": "2000",
+  "devz20": -4.66,
+  "hora": "2026-11-17 06:11:03",
+  "rc": 0
+ },
+ {
+  "simbolo": "1000LUNCUSDT",
+  "side": "LONG",
+  "qty": "2000",
+  "devz20": 3.71,
+  "hora": "2026-11-17 06:30:05",
+  "rc": 0
+ },
+ {
+  "simbolo": "SOONUSDT",
+  "side": "LONG",
+  "qty": "2000",
+  "devz20": 3.3,
+  "hora": "2026-11-17 06:40:42",
+  "rc": 0
+ },
+ {
+  "simbolo": "ARIAUSDT",
+  "side": "SHORT",
+  "qty": "2000",
+  "devz20": -3.53,
+  "hora": "2026-11-17 06:53:45",
+  "rc": 0
+ },
+ {
+  "simbolo": "BULLAUSDT",
+  "side": "LONG",
+  "qty": "2000",
+  "devz20": 2.8,
+  "hora": "2026-11-17 07:16:21",
+  "rc": 0
+ },
+ {
+  "simbolo": "KAVAUSDT",
+  "side": "LONG",
+  "qty": "2000",
+  "devz20": 4.6,
+  "hora": "2026-11-17 07:56:08",
+  "rc": 0
+ },
+ {
+  "simbolo": "BREVUSDT",
+  "side": "LONG",
+  "qty": "2000",
+  "devz20": 2.02,
+  "hora": "2026-11-17 08:07:17",
+  "rc": 0
+ },
+ {
+  "simbolo": "FHEUSDT",
+  "side": "SHORT",
+  "qty": "2000",
+  "devz20": -3.29,
+  "hora": "2026-11-17 08:19:25",
+  "rc": 0
+ },
+ {
+  "simbolo": "CROSSUSDT",
+  "side": "LONG",
+  "qty": "2000",
+  "devz20": 2.3,
+  "hora": "2026-11-17 08:28:14",
+  "rc": 0
+ },
+ {
+  "simbolo": "ASTERUSDT",
+  "side": "SHORT",
+  "qty": "2000",
+  "devz20": -2.52,
+  "hora": "2026-11-17 08:40:02",
+  "rc": 0
+ },
+ {
+  "simbolo": "BREVUSDT",
+  "side": "LONG",
+  "qty": "2000",
+  "devz20": 5.76,
+  "hora": "2026-11-17 09:06:32",
+  "rc": 0
+ },
+ {
+  "simbolo": "MVLLUSDT",
+  "side": "SHORT",
+  "qty": "2000",
+  "devz20": -1.96,
+  "hora": "2026-11-17 09:49:33",
+  "rc": 0
+ },
+ {
+  "simbolo": "MVLLUSDT",
+  "side": "SHORT",
+  "qty": "2000",
+  "devz20": -2.02,
+  "hora": "2026-11-17 10:03:45",
+  "rc": 0
+ },
+ {
+  "simbolo": "PHAUSDT",
+  "side": "SHORT",
+  "qty": "2000",
+  "devz20": -1.85,
+  "hora": "2026-11-17 10:27:42",
+  "rc": 0
+ },
+ {
+  "simbolo": "SOXSUSDT",
+  "side": "LONG",
+  "qty": "2000",
+  "devz20": 2.49,
+  "hora": "2026-11-17 10:40:24",
+  "rc": 0
+ },
+ {
+  "simbolo": "SOXLUSDT",
+  "side": "SHORT",
+  "qty": "2000",
+  "devz20": -2.25,
+  "hora": "2026-11-17 10:49:24",
+  "rc": 0
+ },
+ {
+  "simbolo": "AIOTUSDT",
+  "side": "LONG",
+  "qty": "2000",
+  "devz20": 1.86,
+  "hora": "2026-11-17 10:58:35",
+  "rc": 0
+ },
+ {
+  "simbolo": "CROSSUSDT",
+  "side": "SHORT",
+  "qty": "2000",
+  "devz20": -2.0,
+  "hora": "2026-11-17 11:19:44",
+  "rc": 0
+ },
+ {
+  "simbolo": "SPACEUSDT",
+  "side": "SHORT",
+  "qty": "2000",
+  "devz20": -2.31,
+  "hora": "2026-11-17 11:36:50",
+  "rc": 0
+ },
+ {
+  "simbolo": "CLANKERUSDT",
+  "side": "LONG",
+  "qty": "2000",
+  "devz20": 4.16,
+  "hora": "2026-11-17 12:00:00",
+  "rc": 0
+ },
+ {
+  "simbolo": "ARIAUSDT",
+  "side": "LONG",
+  "qty": "2000",
+  "devz20": 3.08,
+  "hora": "2026-11-17 12:10:58",
+  "rc": 0
+ },
+ {
+  "simbolo": "KAVAUSDT",
+  "side": "LONG",
+  "qty": "2000",
+  "devz20": 4.45,
+  "hora": "2026-11-17 12:48:00",
+  "rc": 0
+ },
+ {
+  "simbolo": "JCTUSDT",
+  "side": "LONG",
+  "qty": "2000",
+  "devz20": 2.77,
+  "hora": "2026-11-17 13:12:52",
+  "rc": 0
+ },
+ {
+  "simbolo": "BREVUSDT",
+  "side": "LONG",
+  "qty": "2000",
+  "devz20": 2.31,
+  "hora": "2026-11-17 14:35:54",
+  "rc": 0
+ },
+ {
+  "simbolo": "SOXSUSDT",
+  "side": "SHORT",
+  "qty": "2000",
+  "devz20": -4.06,
+  "hora": "2026-11-17 16:31:30",
+  "rc": 0
+ },
+ {
+  "simbolo": "SOXLUSDT",
+  "side": "SHORT",
+  "qty": "2000",
+  "devz20": -2.93,
+  "atr_pct": 0.957,
+  "hora": "2026-11-18 20:41:00",
+  "rc": 0
+ },
+ {
+  "simbolo": "ICNTUSDT",
+  "side": "LONG",
+  "qty": "2000",
+  "devz20": 4.75,
+  "atr_pct": 0.719,
+  "hora": "2026-11-18 23:47:18",
+  "rc": 0,
+  "book_ratio": 0.544,
+  "taker_ratio": 0.0,
+  "combustible": "SIN_DATOS"
+ },
+ {
+  "simbolo": "BLESSUSDT",
+  "side": "LONG",
+  "qty": "2000",
+  "devz20": 3.75,
+  "atr_pct": 0.967,
+  "hora": "2026-11-19 00:01:58",
+  "rc": 0,
+  "book_ratio": 0.77,
+  "taker_ratio": 0.0,
+  "combustible": "SIN_DATOS"
+ },
+ {
+  "simbolo": "CROSSUSDT",
+  "side": "SHORT",
+  "qty": "2000",
+  "devz20": -3.25,
+  "atr_pct": 0.895,
+  "hora": "2026-11-19 00:11:54",
+  "rc": 0,
+  "book_ratio": 1.289,
+  "taker_ratio": 0.0,
+  "combustible": "SIN_DATOS"
+ },
+ {
+  "simbolo": "AKEUSDT",
+  "side": "SHORT",
+  "qty": "2000",
+  "devz20": -1.95,
+  "atr_pct": 0.726,
+  "hora": "2026-11-19 00:55:55",
+  "rc": 0,
+  "book_ratio": 1.155,
+  "taker_ratio": 0.0,
+  "combustible": "SIN_DATOS"
+ },
+ {
+  "simbolo": "PIPPINUSDT",
+  "side": "SHORT",
+  "qty": "2000",
+  "devz20": -2.48,
+  "atr_pct": 0.805,
+  "hora": "2026-11-19 01:13:38",
+  "rc": 0,
+  "book_ratio": 1.233,
+  "taker_ratio": 0.0,
+  "combustible": "SIN_DATOS"
+ },
+ {
+  "simbolo": "BMTUSDT",
+  "side": "LONG",
+  "qty": "2000",
+  "devz20": 3.14,
+  "atr_pct": 0.833,
+  "hora": "2026-11-19 01:42:22",
+  "rc": 0,
+  "book_ratio": 0.472,
+  "taker_ratio": 0.0,
+  "combustible": "SIN_DATOS"
+ },
+ {
+  "simbolo": "IDOLUSDT",
+  "side": "LONG",
+  "qty": "2000",
+  "devz20": 3.2,
+  "atr_pct": 0.584,
+  "hora": "2026-11-19 01:57:21",
+  "rc": 0,
+  "book_ratio": 0.527,
+  "taker_ratio": 0.0,
+  "combustible": "SIN_DATOS"
+ },
+ {
+  "simbolo": "INITUSDT",
+  "side": "LONG",
+  "qty": "2000",
+  "devz20": 3.08,
+  "atr_pct": 0.727,
+  "hora": "2026-11-19 02:45:23",
+  "rc": 0,
+  "book_ratio": 0.608,
+  "taker_ratio": 0.0,
+  "combustible": "SIN_DATOS"
+ },
+ {
+  "simbolo": "SKHYUSDT",
+  "side": "SHORT",
+  "qty": "2000",
+  "devz20": -2.46,
+  "atr_pct": 0.791,
+  "hora": "2026-11-19 11:53:39",
+  "rc": 1,
+  "book_ratio": 0.567,
+  "taker_ratio": 1.314,
+  "combustible": "DIVERGE"
+ },
+ {
+  "simbolo": "ERAUSDT",
+  "side": "SHORT",
+  "qty": "2000",
+  "devz20": -1.93,
+  "atr_pct": 0.966,
+  "hora": "2026-11-19 12:03:11",
+  "rc": 0,
+  "book_ratio": 0.752,
+  "taker_ratio": 0.541,
+  "combustible": "BAJISTA"
+ },
+ {
+  "simbolo": "SPCXUSDT",
+  "side": "SHORT",
+  "qty": "2000",
+  "devz20": -2.64,
+  "atr_pct": 0.699,
+  "hora": "2026-11-19 12:16:10",
+  "rc": 0,
+  "book_ratio": 0.51,
+  "taker_ratio": 1.283,
+  "combustible": "DIVERGE"
+ },
+ {
+  "simbolo": "SAPIENUSDT",
+  "side": "LONG",
+  "qty": "2000",
+  "devz20": 4.57,
+  "atr_pct": 0.774,
+  "hora": "2026-11-19 13:21:05",
+  "rc": 0,
+  "book_ratio": 0.247,
+  "taker_ratio": 0.0,
+  "combustible": "SIN_DATOS"
+ }
+]

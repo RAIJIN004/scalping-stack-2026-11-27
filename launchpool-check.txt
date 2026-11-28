@@ -1,0 +1,566 @@
+- generic [active] [ref=f22e1]:
+  - banner [ref=f22e582]:
+    - generic [ref=f22e583]:
+      - link [ref=f22e584] [cursor=pointer]:
+        - /url: https://www.binance.com/en
+        - img "Binance" [ref=f22e585]
+      - link "Buy Crypto" [ref=f22e587] [cursor=pointer]:
+        - /url: https://www.binance.com/en/crypto/buy
+      - link "Markets" [ref=f22e589] [cursor=pointer]:
+        - /url: https://www.binance.com/en/markets/overview
+      - generic [ref=f22e590] [cursor=pointer]: Trade
+      - link "Futures" [ref=f22e595] [cursor=pointer]:
+        - /url: https://www.binance.com/en/futures/home
+      - link "Earn" [ref=f22e599] [cursor=pointer]:
+        - /url: https://www.binance.com/en/earn
+      - link "Square" [ref=f22e603] [cursor=pointer]:
+        - /url: https://www.binance.com/en/square
+      - generic [ref=f22e606] [cursor=pointer]: Institutional
+      - generic [ref=f22e610] [cursor=pointer]: AI
+      - generic [ref=f22e614] [cursor=pointer]: More
+    - generic [ref=f22e618]:
+      - img [ref=f22e624] [cursor=pointer]
+      - button "Deposit" [ref=f22e629] [cursor=pointer]
+      - link [ref=f22e637] [cursor=pointer]:
+        - /url: https://www.binance.com/en/my/dashboard
+      - generic [ref=f22e641] [cursor=pointer]
+      - img [ref=f22e650] [cursor=pointer]
+      - img [ref=f22e656] [cursor=pointer]
+      - img [ref=f22e662] [cursor=pointer]
+      - generic [ref=f22e664] [cursor=pointer]
+  - main [ref=f22e668]:
+    - generic [ref=f22e669]:
+      - generic [ref=f22e673]:
+        - link "Earn" [ref=f22e677] [cursor=pointer]:
+          - /url: /en/earn
+        - link "Advanced Earn" [ref=f22e686] [cursor=pointer]:
+          - /url: /en/earn/advanced-earn
+        - link "TradFi New" [ref=f22e693] [cursor=pointer]:
+          - /url: /en/earn/tradfi-wealth
+          - generic [ref=f22e694]:
+            - text: TradFi
+            - generic [ref=f22e695]: New
+        - link "Loan" [ref=f22e699] [cursor=pointer]:
+          - /url: /en/loan
+        - link "VIP Earn" [ref=f22e706] [cursor=pointer]:
+          - /url: /en/earn/vip-earn
+      - generic [ref=f22e709]:
+        - generic [ref=f22e710]:
+          - generic [ref=f22e711]:
+            - heading "Binance Earn" [level=1] [ref=f22e713]
+            - heading "Smart Earning Starts Here – 300+ Crypto Assets Supported" [level=2] [ref=f22e714]
+            - button "What is Earn?" [ref=f22e716] [cursor=pointer]
+          - generic [ref=f22e720]:
+            - generic [ref=f22e721]:
+              - generic [ref=f22e722]:
+                - generic [ref=f22e723]: My Holdings
+                - button [ref=f22e724] [cursor=pointer]
+                - link [ref=f22e727] [cursor=pointer]:
+                  - /url: /my/wallet/account/earn
+              - generic [ref=f22e731]: ≈ $0
+            - generic [ref=f22e732]:
+              - generic [ref=f22e733]:
+                - generic [ref=f22e734]: Total Profit
+                - link [ref=f22e735] [cursor=pointer]:
+                  - /url: /my/earn/history/simple-earn/flexible
+              - generic [ref=f22e738]: ≈ +$0.01
+            - generic [ref=f22e739]:
+              - generic [ref=f22e740]: Last Day Profit
+              - generic [ref=f22e741]: ≈ $0
+        - generic [ref=f22e744]:
+          - generic [ref=f22e746]:
+            - link [ref=f22e749] [cursor=pointer]:
+              - /url: https://app.binance.com/earn/simple-earn?asset=BNB&productId=BNB001&top=1&_dp=L2Vhcm5zL3NpbXBsZUJ1eT9wcm9kdWN0PUJOQjAwMSZkdXJhdGlvbj1GbGV4aWJsZSZhc3NldD1CTkI
+              - generic [ref=f22e752]:
+                - generic [ref=f22e753]: HODLer Airdrops
+                - generic [ref=f22e754]: Subscribe to BNB Simple Earn Products to receive automatically
+            - link "Share 70 BNB in APR Boost Giveaway Subscribe to PLUME Flexible Products to Join! Share 70 BNB in APR Boost Giveaway" [ref=f22e758] [cursor=pointer]:
+              - /url: https://app.binance.com/earn/simple-earn?asset=PLUME&productId=PLUME001&top=1&_dp=L2Vhcm5zL3NpbXBsZUJ1eT9wcm9kdWN0PVBMVU1FMDAxJmR1cmF0aW9uPUZsZXhpYmxlJmFzc2V0PVBMVU1F
+              - generic [ref=f22e760]:
+                - generic [ref=f22e761]:
+                  - generic [ref=f22e762]: Share 70 BNB in APR Boost Giveaway
+                  - generic [ref=f22e763]: Subscribe to PLUME Flexible Products to Join!
+                - img "Share 70 BNB in APR Boost Giveaway" [ref=f22e764]
+            - link [ref=f22e767] [cursor=pointer]:
+              - /url: https://www.binance.com/lite-loan
+              - generic [ref=f22e770]:
+                - generic [ref=f22e771]: Lite Loan — 50% Off Service Fee
+                - generic [ref=f22e772]: Use BTC as Collateral for Instant Liquidity
+            - link [ref=f22e776] [cursor=pointer]:
+              - /url: https://www.binance.com/earn/rwa-rwusd?modal=SUBSCRIBE
+              - generic [ref=f22e779]:
+                - generic [ref=f22e780]: Now earn 3.61% APR with RWUSD
+                - generic [ref=f22e781]: Use RWUSD as Futures margin while enjoying daily rewards
+            - link [ref=f22e785] [cursor=pointer]:
+              - /url: https://app.binance.com/earn/usde-page?_dp=L3dlYnZpZXcvd2Vidmlldz90eXBlPWRlZmF1bHQmbmVlZER5bmFtaWM9dHJ1ZSZ1cmw9YUhSMGNITTZMeTkzZDNjdVltbHVZVzVqWlM1amIyMHZaV0Z5Ymk5MWMyUmxMWEJoWjJV
+              - generic [ref=f22e788]:
+                - generic [ref=f22e789]: USDe Rewards Are Here
+                - generic [ref=f22e790]: Simply Holding to Earn Rewards
+            - link [ref=f22e794] [cursor=pointer]:
+              - /url: https://app.binance.com/earn/simple-earn?asset=BNB&productId=BNB001&top=1&_dp=L2Vhcm5zL3NpbXBsZUJ1eT9wcm9kdWN0PUJOQjAwMSZkdXJhdGlvbj1GbGV4aWJsZSZhc3NldD1CTkI
+              - generic [ref=f22e797]:
+                - generic [ref=f22e798]: HODLer Airdrops
+                - generic [ref=f22e799]: Subscribe to BNB Simple Earn Products to receive automatically
+            - link [ref=f22e803] [cursor=pointer]:
+              - /url: https://app.binance.com/earn/simple-earn?asset=PLUME&productId=PLUME001&top=1&_dp=L2Vhcm5zL3NpbXBsZUJ1eT9wcm9kdWN0PVBMVU1FMDAxJmR1cmF0aW9uPUZsZXhpYmxlJmFzc2V0PVBMVU1F
+              - generic [ref=f22e806]:
+                - generic [ref=f22e807]: Share 70 BNB in APR Boost Giveaway
+                - generic [ref=f22e808]: Subscribe to PLUME Flexible Products to Join!
+            - link [ref=f22e812] [cursor=pointer]:
+              - /url: https://www.binance.com/lite-loan
+              - generic [ref=f22e815]:
+                - generic [ref=f22e816]: Lite Loan — 50% Off Service Fee
+                - generic [ref=f22e817]: Use BTC as Collateral for Instant Liquidity
+            - link [ref=f22e821] [cursor=pointer]:
+              - /url: https://www.binance.com/earn/rwa-rwusd?modal=SUBSCRIBE
+              - generic [ref=f22e824]:
+                - generic [ref=f22e825]: Now earn 3.61% APR with RWUSD
+                - generic [ref=f22e826]: Use RWUSD as Futures margin while enjoying daily rewards
+            - link [ref=f22e830] [cursor=pointer]:
+              - /url: https://app.binance.com/earn/usde-page?_dp=L3dlYnZpZXcvd2Vidmlldz90eXBlPWRlZmF1bHQmbmVlZER5bmFtaWM9dHJ1ZSZ1cmw9YUhSMGNITTZMeTkzZDNjdVltbHVZVzVqWlM1amIyMHZaV0Z5Ymk5MWMyUmxMWEJoWjJV
+              - generic [ref=f22e833]:
+                - generic [ref=f22e834]: USDe Rewards Are Here
+                - generic [ref=f22e835]: Simply Holding to Earn Rewards
+            - link [ref=f22e839] [cursor=pointer]:
+              - /url: https://app.binance.com/earn/simple-earn?asset=BNB&productId=BNB001&top=1&_dp=L2Vhcm5zL3NpbXBsZUJ1eT9wcm9kdWN0PUJOQjAwMSZkdXJhdGlvbj1GbGV4aWJsZSZhc3NldD1CTkI
+              - generic [ref=f22e842]:
+                - generic [ref=f22e843]: HODLer Airdrops
+                - generic [ref=f22e844]: Subscribe to BNB Simple Earn Products to receive automatically
+          - list [ref=f22e846]:
+            - listitem [ref=f22e847] [cursor=pointer]
+            - listitem [ref=f22e849] [cursor=pointer]
+            - listitem [ref=f22e851] [cursor=pointer]
+            - listitem [ref=f22e853] [cursor=pointer]
+            - listitem [ref=f22e855] [cursor=pointer]
+      - generic [ref=f22e860]:
+        - generic: ←
+        - generic [ref=f22e862]:
+          - generic [ref=f22e865] [cursor=pointer]:
+            - generic [ref=f22e870]:
+              - generic [ref=f22e871]: USDC
+              - generic [ref=f22e872]: Flexible
+            - generic [ref=f22e874]:
+              - generic [ref=f22e875]: APR
+              - generic [ref=f22e876]: 2.62%
+          - generic [ref=f22e880] [cursor=pointer]:
+            - generic [ref=f22e885]:
+              - generic [ref=f22e886]: USDT
+              - generic [ref=f22e887]: Flexible
+            - generic [ref=f22e889]:
+              - generic [ref=f22e890]: Max. APR
+              - generic [ref=f22e891]: 6.63%
+          - generic [ref=f22e895] [cursor=pointer]:
+            - generic [ref=f22e900]:
+              - generic [ref=f22e901]: ETH
+              - generic [ref=f22e902]: Locked
+            - generic [ref=f22e904]:
+              - generic [ref=f22e905]: APR
+              - generic [ref=f22e906]: 1.9%
+          - generic [ref=f22e910] [cursor=pointer]:
+            - generic [ref=f22e915]:
+              - generic [ref=f22e916]: PLUME
+              - generic [ref=f22e917]: Flexible
+            - generic [ref=f22e919]:
+              - generic [ref=f22e920]: APR
+              - generic [ref=f22e921]: 12.18%
+          - generic [ref=f22e925] [cursor=pointer]:
+            - generic [ref=f22e930]:
+              - generic [ref=f22e931]: SOL
+              - generic [ref=f22e932]: Locked
+            - generic [ref=f22e934]:
+              - generic [ref=f22e935]: APR
+              - generic [ref=f22e936]: 4.3%
+          - generic [ref=f22e940] [cursor=pointer]:
+            - generic [ref=f22e945]:
+              - generic [ref=f22e946]: BTC
+              - generic [ref=f22e947]: Flexible
+            - generic [ref=f22e949]:
+              - generic [ref=f22e950]: Max. APR
+              - generic [ref=f22e951]: 0.26%
+          - generic [ref=f22e955] [cursor=pointer]:
+            - generic [ref=f22e960]:
+              - generic [ref=f22e961]: XRP
+              - generic [ref=f22e962]: Flexible
+            - generic [ref=f22e964]:
+              - generic [ref=f22e965]: APR
+              - generic [ref=f22e966]: 0.03%
+          - generic [ref=f22e970] [cursor=pointer]:
+            - generic [ref=f22e975]:
+              - generic [ref=f22e976]: BNB
+              - generic [ref=f22e977]: Locked
+            - generic [ref=f22e979]:
+              - generic [ref=f22e980]: APR
+              - generic [ref=f22e981]: 0.3%
+        - img [ref=f22e983] [cursor=pointer]: →
+      - generic [ref=f22e985]:
+        - generic [ref=f22e987]:
+          - generic [ref=f22e988]:
+            - textbox "Search coins" [ref=f22e995]
+            - generic [ref=f22e996]:
+              - combobox "Select an option" [ref=f22e999] [cursor=pointer]:
+                - generic [ref=f22e1000]: All Durations
+              - combobox "Select an option" [ref=f22e1005] [cursor=pointer]:
+                - generic [ref=f22e1006]: All Products
+            - checkbox "Match My Assets" [ref=f22e1009] [cursor=pointer]
+          - generic [ref=f22e1014]:
+            - generic [ref=f22e1015]:
+              - heading "Popular Products" [level=2] [ref=f22e1016]
+              - link "Yield Arena" [ref=f22e1017] [cursor=pointer]:
+                - /url: /en/earn/yield-arena?from=earn-overview
+            - generic [ref=f22e1025]:
+              - generic [ref=f22e1026]:
+                - generic [ref=f22e1027]: Coins
+                - generic [ref=f22e1028]: Est. APR
+                - generic [ref=f22e1029]: Duration
+              - generic [ref=f22e1031]:
+                - generic [ref=f22e1035] [cursor=pointer]:
+                  - link "USDC" [ref=f22e1037]:
+                    - /url: /en/earn/USDC
+                  - generic [ref=f22e1041]: 2.62%
+                  - generic [ref=f22e1044]: Flexible/Locked
+                - generic [ref=f22e1052] [cursor=pointer]:
+                  - link "USDT" [ref=f22e1054]:
+                    - /url: /en/earn/USDT
+                  - generic [ref=f22e1058]: 3.19%~6.63%
+                  - generic [ref=f22e1060]: Flexible/Locked
+                - generic [ref=f22e1068] [cursor=pointer]:
+                  - link "U" [ref=f22e1070]:
+                    - /url: /en/earn/U
+                  - generic [ref=f22e1074]: 3.61%
+                  - generic [ref=f22e1077]: Flexible
+                - generic [ref=f22e1085] [cursor=pointer]:
+                  - link "BNB" [ref=f22e1087]:
+                    - /url: /en/earn/BNB
+                  - generic [ref=f22e1091]: 0.17%~31.57%
+                  - generic [ref=f22e1093]: Flexible/Locked
+                - generic [ref=f22e1101] [cursor=pointer]:
+                  - link "BTC" [ref=f22e1103]:
+                    - /url: /en/earn/BTC
+                  - generic [ref=f22e1107]: 0.2%~54.45%
+                  - generic [ref=f22e1109]: Flexible/Locked
+                - generic [ref=f22e1117] [cursor=pointer]:
+                  - link "ETH" [ref=f22e1119]:
+                    - /url: /en/earn/ETH
+                  - generic [ref=f22e1123]: 1.3%~97.41%
+                  - generic [ref=f22e1125]: Flexible/Locked
+                - generic [ref=f22e1133] [cursor=pointer]:
+                  - link "SOL" [ref=f22e1135]:
+                    - /url: /en/earn/SOL
+                  - generic [ref=f22e1139]: 2.41%~70.62%
+                  - generic [ref=f22e1141]: Flexible/Locked
+                - generic [ref=f22e1149] [cursor=pointer]:
+                  - link "USD1" [ref=f22e1151]:
+                    - /url: /en/earn/USD1
+                  - generic [ref=f22e1155]: 3.08%
+                  - generic [ref=f22e1158]: Flexible
+                - generic [ref=f22e1166] [cursor=pointer]:
+                  - link "PLUME" [ref=f22e1168]:
+                    - /url: /en/earn/PLUME
+                  - generic [ref=f22e1172]: 12.18%
+                  - generic [ref=f22e1175]: Flexible
+                - generic [ref=f22e1183] [cursor=pointer]:
+                  - link "SENT" [ref=f22e1185]:
+                    - /url: /en/earn/SENT
+                  - generic [ref=f22e1189]: 0.84%~25.9%
+                  - generic [ref=f22e1191]: Flexible/Locked
+              - generic [ref=f22e1196] [cursor=pointer]: View More
+        - generic [ref=f22e1199]:
+          - generic [ref=f22e1200]: Calculate your crypto earnings
+          - generic [ref=f22e1201]: ‌
+          - generic [ref=f22e1204]:
+            - generic [ref=f22e1205]:
+              - generic [ref=f22e1206]: ‌
+              - generic [ref=f22e1209]:
+                - generic [ref=f22e1210]:
+                  - generic [ref=f22e1211]: ‌
+                  - generic [ref=f22e1213]: ‌
+                - generic [ref=f22e1215]: ‌
+                - generic [ref=f22e1218]:
+                  - generic [ref=f22e1219]: ‌
+                  - generic [ref=f22e1221]: ‌
+              - generic [ref=f22e1223]: ‌
+            - generic [ref=f22e1226]:
+              - generic [ref=f22e1227]: ‌
+              - generic [ref=f22e1230]: ‌
+              - generic [ref=f22e1233]: ‌
+          - generic [ref=f22e1239]:
+            - generic [ref=f22e1240]: ‌
+            - generic [ref=f22e1242]: ‌
+        - generic [ref=f22e1245]:
+          - heading "Frequently Asked Questions" [level=2] [ref=f22e1246]
+          - generic [ref=f22e1247]:
+            - generic [ref=f22e1250] [cursor=pointer]:
+              - generic [ref=f22e1251]: "1"
+              - generic [ref=f22e1252]: What is Binance Earn?
+            - generic [ref=f22e1258] [cursor=pointer]:
+              - generic [ref=f22e1259]: "2"
+              - generic [ref=f22e1260]: How does Binance Earn work?
+            - generic [ref=f22e1266] [cursor=pointer]:
+              - generic [ref=f22e1267]: "3"
+              - generic [ref=f22e1268]: Which cryptocurrencies are supported?
+            - generic [ref=f22e1274] [cursor=pointer]:
+              - generic [ref=f22e1275]: "4"
+              - generic [ref=f22e1276]: Am I eligible for Binance Earn?
+            - generic [ref=f22e1282] [cursor=pointer]:
+              - generic [ref=f22e1283]: "5"
+              - generic [ref=f22e1284]: How do I start earning?
+          - generic [ref=f22e1288] [cursor=pointer]: View More
+  - contentinfo [ref=f22e356]:
+    - generic [ref=f22e357]:
+      - generic [ref=f22e358]:
+        - heading "Community" [level=3] [ref=f22e359]
+        - generic [ref=f22e360]:
+          - link [ref=f22e361] [cursor=pointer]:
+            - /url: https://discord.gg/jE4wt8g2H2
+          - link [ref=f22e364] [cursor=pointer]:
+            - /url: https://www.binance.com/en/community#telegram-communities
+          - link [ref=f22e367] [cursor=pointer]:
+            - /url: https://www.tiktok.com/@binance?lang=en
+          - link [ref=f22e370] [cursor=pointer]:
+            - /url: https://www.facebook.com/binance
+          - link [ref=f22e373] [cursor=pointer]:
+            - /url: https://twitter.com/binance
+          - link [ref=f22e376] [cursor=pointer]:
+            - /url: https://www.reddit.com/r/binance
+          - link [ref=f22e379] [cursor=pointer]:
+            - /url: https://www.instagram.com/Binance/
+          - link [ref=f22e382] [cursor=pointer]:
+            - /url: https://coinmarketcap.com/exchanges/binance/
+          - link [ref=f22e385] [cursor=pointer]:
+            - /url: https://www.youtube.com/binanceyoutube
+          - link [ref=f22e388] [cursor=pointer]:
+            - /url: https://www.whatsapp.com/channel/0029VarQ6LL6rsQq7nwhmn1y
+          - link [ref=f22e391] [cursor=pointer]:
+            - /url: https://www.binance.com/en/community
+        - generic [ref=f22e394]:
+          - generic [ref=f22e395]: English
+          - generic [ref=f22e403]: USD-$
+          - generic [ref=f22e413]:
+            - generic [ref=f22e414]: Theme
+            - switch "switch" [checked] [ref=f22e415] [cursor=pointer]
+      - generic [ref=f22e419]:
+        - generic [ref=f22e421]:
+          - heading "About Us" [level=3] [ref=f22e422]
+          - list [ref=f22e423]:
+            - listitem [ref=f22e424]:
+              - link "About" [ref=f22e425] [cursor=pointer]:
+                - /url: https://www.binance.com/en/about
+            - listitem [ref=f22e426]:
+              - link "Careers" [ref=f22e427] [cursor=pointer]:
+                - /url: https://www.binance.com/en/careers
+            - listitem [ref=f22e428]:
+              - link "Announcements" [ref=f22e429] [cursor=pointer]:
+                - /url: https://www.binance.com/en/support/announcement
+            - listitem [ref=f22e430]:
+              - link "News" [ref=f22e431] [cursor=pointer]:
+                - /url: https://www.binance.com/en/square/news/all
+            - listitem [ref=f22e432]:
+              - link "Press" [ref=f22e433] [cursor=pointer]:
+                - /url: https://www.binance.com/en/press
+            - listitem [ref=f22e434]:
+              - link "Legal" [ref=f22e435] [cursor=pointer]:
+                - /url: https://www.binance.com/en/legal/home
+            - listitem [ref=f22e436]:
+              - link "Terms" [ref=f22e437] [cursor=pointer]:
+                - /url: https://www.binance.com/en/terms
+            - listitem [ref=f22e438]:
+              - link "Privacy" [ref=f22e439] [cursor=pointer]:
+                - /url: https://www.binance.com/en/about-legal/privacy-portal
+            - listitem [ref=f22e440]:
+              - link "Building Trust" [ref=f22e441] [cursor=pointer]:
+                - /url: https://www.binance.com/en/land/building_trust
+            - listitem [ref=f22e442]:
+              - link "Blog" [ref=f22e443] [cursor=pointer]:
+                - /url: https://www.binance.com/en/blog
+            - listitem [ref=f22e444]:
+              - link "Community" [ref=f22e445] [cursor=pointer]:
+                - /url: https://www.binance.com/en/community
+            - listitem [ref=f22e446]:
+              - link "Risk Warning" [ref=f22e447] [cursor=pointer]:
+                - /url: https://www.binance.com/en/risk-warning
+            - listitem [ref=f22e448]:
+              - link "Notices" [ref=f22e449] [cursor=pointer]:
+                - /url: https://www.binance.com/en/support/list/notices
+            - listitem [ref=f22e450]:
+              - link "Downloads" [ref=f22e451] [cursor=pointer]:
+                - /url: https://www.binance.com/en/download
+            - listitem [ref=f22e452]:
+              - link "Desktop Application" [ref=f22e453] [cursor=pointer]:
+                - /url: https://www.binance.com/en/desktop-download
+            - listitem [ref=f22e454]:
+              - link "Whistleblowing Channel" [ref=f22e455] [cursor=pointer]:
+                - /url: https://www.binance.com/en/whistleblowing/welcome
+        - generic [ref=f22e457]:
+          - heading "Products" [level=3] [ref=f22e458]
+          - list [ref=f22e459]:
+            - listitem [ref=f22e460]:
+              - link "Exchange" [ref=f22e461] [cursor=pointer]:
+                - /url: https://www.binance.com/en/trade
+            - listitem [ref=f22e462]:
+              - link "Buy Crypto" [ref=f22e463] [cursor=pointer]:
+                - /url: https://www.binance.com/en/crypto/buy
+            - listitem [ref=f22e464]:
+              - link "Pay" [ref=f22e465] [cursor=pointer]:
+                - /url: https://www.binance.com/en/my/wallet/account/payment
+            - listitem [ref=f22e466]:
+              - link "Crypto Payments" [ref=f22e467] [cursor=pointer]:
+                - /url: https://pay.binance.com/en
+            - listitem [ref=f22e468]:
+              - link "Binance Junior" [ref=f22e469] [cursor=pointer]:
+                - /url: https://www.binance.com/en/binance-junior
+            - listitem [ref=f22e470]:
+              - link "Card" [ref=f22e471] [cursor=pointer]:
+                - /url: https://www.binance.com/en/cards/dashboard
+            - listitem [ref=f22e472]:
+              - link "Academy" [ref=f22e473] [cursor=pointer]:
+                - /url: https://www.binance.com/en/academy
+            - listitem [ref=f22e474]:
+              - link "Gift Card" [ref=f22e475] [cursor=pointer]:
+                - /url: https://www.binance.com/en/gift-card
+            - listitem [ref=f22e476]:
+              - link "Launchpool" [ref=f22e477] [cursor=pointer]:
+                - /url: https://www.binance.com/en/launchpool
+            - listitem [ref=f22e478]:
+              - link "Auto-Invest" [ref=f22e479] [cursor=pointer]:
+                - /url: https://www.binance.com/en/auto-invest
+            - listitem [ref=f22e480]:
+              - link "ETH Staking" [ref=f22e481] [cursor=pointer]:
+                - /url: https://www.binance.com/en/eth2
+            - listitem [ref=f22e482]:
+              - link "BABT" [ref=f22e483] [cursor=pointer]:
+                - /url: https://www.binance.com/en/BABT?source=footer
+            - listitem [ref=f22e484]:
+              - link "Research" [ref=f22e485] [cursor=pointer]:
+                - /url: https://www.binance.com/en/research
+            - listitem [ref=f22e486]:
+              - link "Charity" [ref=f22e487] [cursor=pointer]:
+                - /url: https://www.binance.charity
+        - generic [ref=f22e488]:
+          - generic [ref=f22e489]:
+            - heading "Business" [level=3] [ref=f22e490]
+            - list [ref=f22e491]:
+              - listitem [ref=f22e492]:
+                - link "P2P Merchant Application" [ref=f22e493] [cursor=pointer]:
+                  - /url: https://c2c.binance.com/en/merchantApplication
+              - listitem [ref=f22e494]:
+                - link "Listing Application" [ref=f22e495] [cursor=pointer]:
+                  - /url: https://www.binance.com/en/my/coin-apply
+              - listitem [ref=f22e496]:
+                - link "Institutional & VIP Services" [ref=f22e497] [cursor=pointer]:
+                  - /url: https://www.binance.com/en/vip-institutional-services
+              - listitem [ref=f22e498]:
+                - link "Labs" [ref=f22e499] [cursor=pointer]:
+                  - /url: https://labs.binance.com/
+              - listitem [ref=f22e500]:
+                - link "Pay Onchain" [ref=f22e501] [cursor=pointer]:
+                  - /url: https://www.binance.com/en/binance-connect
+          - generic [ref=f22e502]:
+            - heading "Learn" [level=3] [ref=f22e503]
+            - list [ref=f22e504]:
+              - listitem [ref=f22e505]:
+                - link "Learn & Earn" [ref=f22e506] [cursor=pointer]:
+                  - /url: https://www.binance.com/en/academy/learn-and-earn
+              - listitem [ref=f22e507]:
+                - link "Browse Crypto Prices" [ref=f22e508] [cursor=pointer]:
+                  - /url: https://www.binance.com/en/price
+              - listitem [ref=f22e509]:
+                - link "Bitcoin Price" [ref=f22e510] [cursor=pointer]:
+                  - /url: https://www.binance.com/en/price/bitcoin
+              - listitem [ref=f22e511]:
+                - link "Ethereum Price" [ref=f22e512] [cursor=pointer]:
+                  - /url: https://www.binance.com/en/price/ethereum
+              - listitem [ref=f22e513]:
+                - link "Browse Crypto Price Predictions" [ref=f22e514] [cursor=pointer]:
+                  - /url: https://www.binance.com/en/price-prediction
+              - listitem [ref=f22e515]:
+                - link "Bitcoin Price Prediction" [ref=f22e516] [cursor=pointer]:
+                  - /url: https://www.binance.com/en/price-prediction/bitcoin
+              - listitem [ref=f22e517]:
+                - link "Ethereum Price Prediction" [ref=f22e518] [cursor=pointer]:
+                  - /url: https://www.binance.com/en/price-prediction/ethereum
+              - listitem [ref=f22e519]:
+                - link "Ethereum Upgrade (Pectra)" [ref=f22e520] [cursor=pointer]:
+                  - /url: https://www.binance.com/en/ethereum-upgrade
+              - listitem [ref=f22e521]:
+                - link "Buy Bitcoin" [ref=f22e522] [cursor=pointer]:
+                  - /url: https://www.binance.com/en/how-to-buy/bitcoin
+              - listitem [ref=f22e523]:
+                - link "Buy BNB" [ref=f22e524] [cursor=pointer]:
+                  - /url: https://www.binance.com/en/how-to-buy/bnb
+              - listitem [ref=f22e525]:
+                - link "Buy XRP" [ref=f22e526] [cursor=pointer]:
+                  - /url: https://www.binance.com/en/how-to-buy/xrp
+              - listitem [ref=f22e527]:
+                - link "Buy Dogecoin" [ref=f22e528] [cursor=pointer]:
+                  - /url: https://www.binance.com/en/how-to-buy/dogecoin
+              - listitem [ref=f22e529]:
+                - link "Buy Ethereum" [ref=f22e530] [cursor=pointer]:
+                  - /url: https://www.binance.com/en/how-to-buy/ethereum
+              - listitem [ref=f22e531]:
+                - link "Buy Tradable Altcoins" [ref=f22e532] [cursor=pointer]:
+                  - /url: https://www.binance.com/en/altcoins/tradable
+        - generic [ref=f22e533]:
+          - generic [ref=f22e534]:
+            - heading "Service" [level=3] [ref=f22e535]
+            - list [ref=f22e536]:
+              - listitem [ref=f22e537]:
+                - link "Affiliate" [ref=f22e538] [cursor=pointer]:
+                  - /url: https://www.binance.com/en/activity/referral?stopRedirectToActivity=true
+              - listitem [ref=f22e539]:
+                - link "Referral" [ref=f22e540] [cursor=pointer]:
+                  - /url: https://www.binance.com/en/activity/referral
+              - listitem [ref=f22e541]:
+                - link "BNB" [ref=f22e542] [cursor=pointer]:
+                  - /url: https://www.binance.com/en/bnb
+              - listitem [ref=f22e543]:
+                - link "OTC & Execution Services" [ref=f22e544] [cursor=pointer]:
+                  - /url: https://www.binance.com/en/otc
+              - listitem [ref=f22e545]:
+                - link "Historical Market Data" [ref=f22e546] [cursor=pointer]:
+                  - /url: https://data.binance.vision
+              - listitem [ref=f22e547]:
+                - link "Trading Insight" [ref=f22e548] [cursor=pointer]:
+                  - /url: https://www.binance.com/en/trading_insight/glass?id=22&token=BTC
+              - listitem [ref=f22e549]:
+                - link "Proof of Reserves" [ref=f22e550] [cursor=pointer]:
+                  - /url: https://www.binance.com/en/proof-of-reserves
+          - generic [ref=f22e551]:
+            - heading "Support" [level=3] [ref=f22e552]
+            - list [ref=f22e553]:
+              - listitem [ref=f22e554]:
+                - link "24/7 Chat Support" [ref=f22e555] [cursor=pointer]:
+                  - /url: https://www.binance.com/en/chat?sourceEntry=4
+              - listitem [ref=f22e556]:
+                - link "Support Center" [ref=f22e557] [cursor=pointer]:
+                  - /url: https://www.binance.com/en/support
+              - listitem [ref=f22e558]:
+                - link "Product Feedback & Suggestions" [ref=f22e559] [cursor=pointer]:
+                  - /url: https://www.binance.com/en/my/user-support/feedback/entry
+              - listitem [ref=f22e560]:
+                - link "Fees" [ref=f22e561] [cursor=pointer]:
+                  - /url: https://www.binance.com/en/fee
+              - listitem [ref=f22e562]:
+                - link "APIs" [ref=f22e563] [cursor=pointer]:
+                  - /url: https://www.binance.com/en/binance-api
+              - listitem [ref=f22e564]:
+                - link "Binance Verify" [ref=f22e565] [cursor=pointer]:
+                  - /url: https://www.binance.com/en/official-verification
+              - listitem [ref=f22e566]:
+                - link "Trading Parameters" [ref=f22e567] [cursor=pointer]:
+                  - /url: https://www.binance.com/en/trade-parameters
+              - listitem [ref=f22e568]:
+                - link "Binance Airdrop Portal" [ref=f22e569] [cursor=pointer]:
+                  - /url: https://www.binance.com/en/airdrop
+              - listitem [ref=f22e570]:
+                - link "Law Enforcement Requests" [ref=f22e571] [cursor=pointer]:
+                  - /url: https://www.binance.com/en/support/law-enforcement
+              - listitem [ref=f22e572]:
+                - link "How to Raise a Complaint" [ref=f22e573] [cursor=pointer]:
+                  - /url: https://www.binance.com/en/support/faq/detail/fcda7991306f4d5f91bb2a1709d26b4c
+    - generic [ref=f22e574]:
+      - generic [ref=f22e576]: "Binance ADGM entities are regulated by the Financial Services Regulatory Authority (FSRA) of the Abu Dhabi Global Markets (ADGM) as follows: (1) Nest Exchange Limited is recognised as a Recognised Investment Exchange (Derivatives), with a stipulation to Operate a Multilateral Trading Facility; (2) Nest Clearing and Custody Limited is recognised as a Recognised Clearing House, with a stipulation to Provide Custody and operating a Central Securities Depository; (3) Nest Trading Limited is authorised to carry out the following Regulated Activities: (i) Dealing in Investments as Principal; (ii) Dealing in Investments as Agent; (iii) Arranging Deals in Investments; (iv) Managing Assets; (v) Providing Money Services; and (vi) Arranging Custody. Risk Warning: virtual asset prices can be volatile. The value of your investment may go down or up and you may not get back the amount invested. You are solely responsible for your investment decisions and Binance is not liable for any trading losses you may incur."
+      - generic [ref=f22e578]:
+        - text: Binance
+        - generic [ref=f22e579]: © 2026
+        - text: Cookie Preferences
+  - generic [ref=f22e1290] [cursor=pointer]

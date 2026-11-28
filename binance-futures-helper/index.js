@@ -1,6 +1,7 @@
 // binance-futures-helper: MCP opcional de control fino para Binance Futures.
-// Visibilidad real de algo-orders (TP/SL) + auditoría y creación SIN duplicados.
-// Lee credenciales del entorno (NO hardcodeadas): BINANCE_API_KEY / BINANCE_API_SECRET / BINANCE_BASE_URL
+// Cuenta elegida por BINANCE_ACCOUNT (testnet por defecto; real solo si se pide
+// explicitamente). Lee credenciales del entorno (NO hardcodeadas):
+//   BINANCE_API_KEY / BINANCE_API_SECRET / BINANCE_BASE_URL
 // v1.1.0 (2026-08-31): fixes aplicados —
 //  - cancel_all_algos: refetch entre cancelaciones (algoId se invalida tras cancelar).
 //  - set_protection: dedupe de TP compara también `quantity` (no solo triggerPrice).
@@ -15,8 +16,9 @@ import crypto from "node:crypto";
 
 const API_KEY = process.env.BINANCE_API_KEY || "";
 const API_SECRET = process.env.BINANCE_API_SECRET || "";
-const BASE_URL = (process.env.BINANCE_BASE_URL || "https://fapi.binance.com").replace(/\/+$/, "");
+const BASE_URL = (process.env.BINANCE_BASE_URL || "https://demo-fapi.binance.com").replace(/\/+$/, "");
 const RECV_WINDOW = process.env.BINANCE_RECV_WINDOW || "50000";
+const ACCOUNT = process.env.BINANCE_ACCOUNT || "testnet";
 
 let timeOffset = 0;
 let lastSync = 0;

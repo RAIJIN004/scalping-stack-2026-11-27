@@ -1,5 +1,42 @@
 {
-  "updated_at": "2026-10-18T02:20:13.069357-05:00",
-  "source": "pendiente corrida del crypto-unlocks-updater (nuevo formato con recipient)",
-  "tokens": {}
+  "updated_at": "2026-10-18T02:23:00-05:00",
+  "source": "DefiLlama via Chrome",
+  "tokens": {
+    "celestia": {
+      "symbol": "TIA",
+      "next_unlock_usd": 114625,
+      "pct_float": 0.019,
+      "date": "2026-10-18T14:48:00-05:00",
+      "countdown": "12H 27M",
+      "recipient": "R&D & Ecosystem",
+      "unlock_type": "cliff"
+    },
+    "canton": {
+      "symbol": "CC",
+      "next_unlock_usd": 15340000,
+      "pct_float": 0.38,
+      "date": "2026-10-18T19:00:00-05:00",
+      "countdown": "16H 38M",
+      "recipient": "App Rewards (forecast), Validator Rewards (forecast) and Super Validator Rewards (forecast)",
+      "unlock_type": "linear"
+    },
+    "orderly": {
+      "symbol": "ORDER",
+      "next_unlock_usd": 15213,
+      "pct_float": 0.12,
+      "date": "2026-10-18T19:00:00-05:00",
+      "countdown": "16H 38M",
+      "recipient": "Market Making Rewards",
+      "unlock_type": "cliff"
+    },
+    "salty.io": {
+      "symbol": "SALT",
+      "next_unlock_usd": 15.72,
+      "pct_float": 0.29,
+      "date": "2026-10-18T06:58:00-05:00",
+      "countdown": "4H 37M",
+      "recipient": "Emissions, Liquidity Bootstrapping and Staking Bootstrapping",
+      "unlock_type": "linear"
+    }
+  }
 }
