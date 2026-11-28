@@ -128,6 +128,9 @@ def detectar_cierres():
     actualizaban a mano. Devuelve [(sym, rpnl)] sin repetir.
     """
     out = []
+    # FIX 27/11: faltaba definir 'inicio' -> NameError silencioso.
+    inicio = int(time.mktime(time.strptime(
+        time.strftime("%Y-%m-%d 00:00:00"), "%Y-%m-%d %H:%M:%S")) * 1000)
     try:
         # 18/11: la ventana de 6h se tragaba los cierres del dia anterior cuando
         # el cazador cruzaba medianoche (re-detecto las 4 perdidas del 17/11 y
@@ -169,7 +172,12 @@ def procesar_cierres(armados, veto):
         cerrados = detectar_cierres()
     except Exception:
         return cambio
+    # Agrupar por simbolo: un cierre con trailing puede tener varias fills
+    # (TRUMPUSDT tuvo 2: -0.0788 y -0.0230). La regla de modo debe ver el NETO.
+    neto_por_sym = {}
     for sym, rpnl in cerrados:
+        neto_por_sym[sym] = neto_por_sym.get(sym, 0) + rpnl
+    for sym, rpnl in neto_por_sym.items():
         if rpnl < 0:
             n = vetar(sym)
             veto.add(sym)
@@ -184,6 +192,13 @@ def procesar_cierres(armados, veto):
                 armados.discard(sym)
                 print("[%s] %s cerro GANANDO (%.4f) -> puede re-entrar"
                       % (time.strftime("%H:%M:%S"), sym, rpnl))
+        # REGLA DE MODO (19/11, conectada 27/11): ganador->REAL,
+        # perdedor->TESTNET. Antes este cazador NUNCA la llamaba.
+        try:
+            import modo_automatico as ma
+            ma.aplicar_regla_modo(rpnl)
+        except Exception as e:
+            print("  (no pude aplicar regla de modo: %s)" % str(e)[:70])
     return cambio
 
 
