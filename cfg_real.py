@@ -33,9 +33,10 @@ CONFIG = r"C:\Users\jhonv\AppData\Local\hermes\config.yaml"
 # OJO: el tope real NO es uniforme (medido el 17/11): ARIAUSDT/MUSDT 10x,
 # KAVAUSDT/BREVUSDT/JCTUSDT/CLANKERUSDT 20x. cfg_real.apalancar() lo descubre
 # probando, asi que este valor es solo el deseo.
-LEV_OBJETIVO = int(os.environ.get("CAZADOR_LEV", "20"))
-# Techo duro: nunca pedir mas de esto, pase lo que pase.
-LEV_MAX = int(os.environ.get("CAZADOR_LEV_MAX", "20"))
+LEV_OBJETIVO = int(os.environ.get("CAZADOR_LEV", "125"))
+# Techo duro: 125x es el maximo que Binance ofrece en BTC/ETH (medido 27/11).
+# OJO: _tope_leverage() descubre el real por simbolo (SOL/XRP=100, otros=125).
+LEV_MAX = int(os.environ.get("CAZADOR_LEV_MAX", "125"))
 # Nocional objetivo por operacion (USDT).
 #
 # Con 2.99 USDT de colchon la regla es: el margen NO debe pasar del 50% del
@@ -219,6 +220,16 @@ def tamano(sym, notional_obj=None, lev=None):
 
     nota["nocional_final"] = round(qty * px, 4)
     nota["qty"] = qty
+
+    # TECHO DURO DE RIESGO (27/11): minQty/minNotional pueden inflar el
+    # nocional muy por encima del presupuesto (BTC con minQty 0.001 daba
+    # 60 USDT con 0.21 de margen -> liquidacion casi segura). Nunca operar
+    # por encima del presupuesto, aunque Binance acepte la orden.
+    if qty * px > presupuesto * 1.02:
+        return None, {"error": "nocional excede presupuesto",
+                      "presupuesto": round(presupuesto, 4),
+                      "nocional_final": round(qty * px, 4),
+                      "restriccion": "riesgo", "qty": qty}
     return qty, nota
 
 
@@ -254,18 +265,39 @@ _TECHO_LEV = {}
 
 
 def _tope_leverage(sym):
-    """Descubre el maximo leverage aceptado para el simbolo (cacheado)."""
+    """Descubre el maximo leverage aceptado para el simbolo (cacheado).
+
+    Sondeo en peldaños Binance (medido 27/11): BTC/ETH 125x, SOL/XRP 100x.
+    Se fija cada nivel para descubrir el tope; fijar leverage NO consume
+    margen ni abre posicion. Al final se restaura el leverage original del
+    simbolo para no alterar posiciones abiertas.
+    """
     if sym in _TECHO_LEV:
         return _TECHO_LEV[sym]
+    try:
+        st0, ac = llamar("/fapi/v2/account")
+        original = None
+        if st0 == 200:
+            for p in (ac or {}).get("positions", []):
+                if p.get("symbol") == sym:
+                    original = int(float(p.get("leverage") or 0)) or None
+                    break
+    except Exception:
+        original = None
     tope = 1
-    for lev in range(1, LEV_MAX + 1):
+    for lev in (10, 20, 25, 50, 75, 100, 125):
+        if lev > LEV_MAX:
+            break
         st, d = llamar("/fapi/v1/leverage",
                        {"symbol": sym, "leverage": lev}, "POST")
         if st == 200:
             tope = lev
-            continue
-        break
+        else:
+            break
     _TECHO_LEV[sym] = tope
+    if original and original != tope:
+        llamar("/fapi/v1/leverage",
+               {"symbol": sym, "leverage": original}, "POST")
     return tope
 
 

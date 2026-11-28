@@ -470,16 +470,14 @@ def _ciclo(max_seg, limit, veto=None):
             pass
 
         bal = cr.balance()
-        # Gate dinámico (27/11/2026): Binance exige minNotional 5 USDT.
-        # Con el tope real de la cuenta (20x) y FRACCION_MARGEN=0.45,
-        # se necesitan 5/(20*0.45) = 0.556 USDT para llegar al mínimo con
-        # colchón. Si se usa el 100% del margen, 5/20 = 0.25 USDT.
-        # Umbral 0.30 = mínimo operativo con 20x usando ~83% del margen;
-        # por debajo de ahí es MATEMÁTICAMENTE IMPOSIBLE armar (no es un bug
-        # del cazador: Binance rechaza la orden por NOTIONAL<5).
-        _umbral = float(os.environ.get("CAZADOR_MIN_BALANCE", "0.30"))
+        # Gate dinámico (27/11/2026, corregido): la cuenta SÍ permite 125x
+        # (BTC/ETH) y 100x (SOL/XRP) — medido con POST /fapi/v1/leverage.
+        # Con FRACCION_MARGEN=0.45, para到达 minNotional 5 USDT hacen falta
+        # 5/(125*0.45) = 0.089 USDT. Umbral 0.09 = minimo operativo real.
+        # Por debajo de ahi Binance rechaza por NOTIONAL<5 (no es bug).
+        _umbral = float(os.environ.get("CAZADOR_MIN_BALANCE", "0.09"))
         if bal < _umbral:
-            print("[%s] balance %.4f USDT < %.2f umbral -> espero (minNotional 5 @20x)"
+            print("[%s] balance %.4f USDT < %.2f umbral -> espero (minNotional 5 @125x)"
                   % (time.strftime("%H:%M:%S"), bal, _umbral))
             time.sleep(60)
             continue

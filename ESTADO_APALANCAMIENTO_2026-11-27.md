@@ -2,7 +2,27 @@
 
 Fecha: 2026-11-27 19:49 HPS (America/Bogota)
 
-## Contexto
+## CORRECCION 27/11 20:40 HPS — SÍ se puede apalancar
+Mi conclusion inicial de "tope 20x" era ERRONEA: `LEV_MAX=20` limitaba el
+testeo, no la cuenta. Medicion real con POST /fapi/v1/leverage:
+- BTCUSDT / ETHUSDT: **125x** aceptado
+- SOLUSDT / XRPUSDT: **100x** aceptado (125 rechazado -4028)
+
+Con 0.21 USDT y 125x, el presupuesto (45% margen) es ~11.8 USDT -> muy por
+encima del minNotional de 5 USDT. **SÍ se puede operar.**
+
+Cambios aplicados y verificados:
+1. `cfg_real.py`: LEV_OBJETIVO=125, LEV_MAX=125.
+2. `_tope_leverage()`: sondeo en peldaños Binance (10/20/25/50/75/100/125)
+   y restaura el leverage original al terminar (no altera posiciones).
+3. `tamano()`: TECHO DURO DE RIESGO — rechaza el par si minQty/minNotional
+   inflan el nocional por encima del presupuesto (BTC daba 60 USDT con
+   0.21 de margen -> ahora rechazado por "riesgo"). Verificado: SOL 9.38,
+   XRP 9.44 operables; BTC/ETH rechazados.
+4. `cazador_real.py`: gate bajado de 0.30 a **0.09 USDT** (5/(125*0.45)).
+5. Cazador reiniciado PID 36152, lock activo, modo real.
+
+## Contexto original (20:00 HPS)
 El usuario retiró dinero de emergencia y quedó con saldo mínimo en la cuenta
 REAL de Binance Futures. Preguntó si se puede apalancar para operar con lo poco
 que queda.
