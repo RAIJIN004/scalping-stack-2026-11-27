@@ -118,6 +118,30 @@ def racha_pausada():
 
 # --- deteccion de cierres (espejo de testnet) ------------------------------
 _CIERRES_VISTOS = set()
+CIERRES_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)),
+                            "cierres_vistos.json")
+
+
+def _cargar_vistos():
+    """Carga los cierres ya contabilizados para no re-detectarlos al reiniciar."""
+    global _CIERRES_VISTOS
+    try:
+        d = json.load(open(CIERRES_PATH, encoding="utf-8"))
+        _CIERRES_VISTOS = set(d.get("ids") or [])
+    except Exception:
+        _CIERRES_VISTOS = set()
+
+
+def _guardar_vistos():
+    try:
+        json.dump({"ids": sorted(_CIERRES_VISTOS)},
+                  open(CIERRES_PATH, "w", encoding="utf-8"),
+                  ensure_ascii=False, indent=1)
+    except Exception:
+        pass
+
+
+_cargar_vistos()
 
 
 def detectar_cierres():
@@ -154,6 +178,7 @@ def detectar_cierres():
         if rpnl == 0:
             continue
         _CIERRES_VISTOS.add(oid)
+        _guardar_vistos()
         out.append((x.get("symbol"), rpnl))
     return out
 

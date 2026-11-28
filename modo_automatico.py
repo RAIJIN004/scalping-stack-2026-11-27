@@ -109,12 +109,23 @@ def _matar_por_comando(nombre):
     Cubre a cazador_real.py (el paralelo), que comparte candado pero no
     necesariamente el mismo proceso que el PID del lock.
     """
-    guia = "cazador_real.py" if nombre.upper() == "REAL" else "cazador_entradas.py"
+    # FIX 27/11: el cazador REAL tambien es cazador_entradas.py (con --real),
+    # asi que matar por nombre simple mataba al recien arrancado y al proceso
+    # que llamaba a la regla. Filtrar por la presencia del flag --real.
+    es_real = nombre.upper() == "REAL"
+    if es_real:
+        cond = ('(($_.CommandLine -like \'*cazador_entradas.py*\') -and '
+                '($_.CommandLine -like \'*--real*\')) -or '
+                '($_.CommandLine -like \'*cazador_real.py*\')')
+    else:
+        cond = ('(($_.CommandLine -like \'*cazador_entradas.py*\') -and '
+                '($_.CommandLine -notlike \'*--real*\'))')
+    guia = " (%s)" % cond
     try:
         import subprocess
         ps = ("Get-CimInstance Win32_Process -Filter \"Name='python.exe'\" | "
-              "Where-Object { $_.CommandLine -like '*%s*' } | "
-              "ForEach-Object { $_.ProcessId }" % guia)
+              "Where-Object { %s } | "
+              "ForEach-Object { $_.ProcessId }" % cond)
         r = subprocess.run(["powershell", "-NoProfile", "-Command", ps],
                            capture_output=True, text=True, timeout=30)
         for linea in (r.stdout or "").split():
@@ -214,9 +225,11 @@ def asegurar_modo(real, qty=2000, max_seg=86400):
                    actual.upper())
     # 2) cancelar las ordenes colgadas de esa cuenta
     _cancelar_colgadas(actual == "real")
+    # FIX 27/11: guardar el modo ANTES de arrancar. Si el arranque falla o
+    # el proceso se corta, el estado en disco ya refleja el cambio.
+    _guardar_modo("real" if real else "testnet", por="cierre")
     # 3) arrancar el cazador de la cuenta debida
     _arrancar(real, qty=qty, max_seg=max_seg)
-    _guardar_modo("real" if real else "testnet", por="cierre")
     return True, ("real" if real else "testnet")
 
 
